@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-03T07:23:46.281Z",
+  "updatedAt": "2026-12-03T07:48:13.369Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -25372,7 +25372,7 @@
       "basedOn": "v_uvqp16jnsx",
       "createdAt": "2026-11-13T02:03:38.990Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-11-24T09:08:36.317Z",
+      "updatedAt": "2026-12-03T07:48:09.549Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2027",
@@ -28061,7 +28061,7 @@
                   {
                     "id": "n_1681za4jjn",
                     "type": "department",
-                    "name": "Strategy, Business Development and Business Model and Agile Innovation Capital",
+                    "name": "Strategy, Business Development, Business Model and Business Analysis",
                     "nameEn": "",
                     "code": "",
                     "title": "",
@@ -28347,7 +28347,7 @@
       "basedOn": "v_dy5dd59e3b",
       "createdAt": "2026-12-03T03:06:08.949Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-03T07:23:38.175Z",
+      "updatedAt": "2026-12-03T07:46:32.776Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE SYSTEM & PROJECT CO., LTD. (PSP) 2027",
@@ -31645,7 +31645,7 @@
                   {
                     "id": "n_6j000zg4uc",
                     "type": "office",
-                    "name": "Strategy, Business Development and Business Model and Agile Innovation Capital",
+                    "name": "Strategy, Business Development, Business Model and Business Analysis",
                     "nameEn": "",
                     "code": "",
                     "title": "",
