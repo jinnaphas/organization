@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-03T06:24:07.198Z",
+  "updatedAt": "2026-12-03T06:27:32.015Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -49,11 +49,6 @@
       "code": "PSP",
       "nameTh": "",
       "nameEn": "Precise System & Project Co., Ltd."
-    },
-    {
-      "code": "PPD",
-      "nameTh": "",
-      "nameEn": "Pacific Prosperity Development Co., Ltd."
     }
   ],
   "versions": [
@@ -5301,10 +5296,10 @@
       "companyCode": "PCE",
       "versionNo": 1,
       "name": "โครงสร้างองค์กร พ.ศ. 2568 (Revision 2)",
-      "status": "active",
+      "status": "inactive",
       "model": "industrial",
       "effectiveDate": "2025-07-01",
-      "endDate": null,
+      "endDate": "2026-12-31",
       "plannedDate": "",
       "note": "นำเข้าจากไฟล์ Organization_Current_2026-2027.xlsx แท็บ “Org PCE Current”\nRevenue stream: RENEWABLE ENERGY\nผู้ลงนาม: เสนอ MD · ตรวจสอบ CEO-RS · อนุมัติ CEO",
       "approvalRef": "เอกสารโครงสร้างองค์กร No.2 ลงวันที่ July 1, 2025",
@@ -5658,7 +5653,9 @@
           "w": 454.9,
           "h": 82
         }
-      }
+      },
+      "retiredAt": "2026-12-03T06:18:07.676Z",
+      "retiredBy": "@jinnaphas"
     },
     {
       "id": "v_pem_2026r3",
@@ -24284,9 +24281,9 @@
       "companyCode": "PCE",
       "versionNo": 2,
       "name": "ร่างโครงสร้างองค์กร พ.ศ. 2570",
-      "status": "draft",
+      "status": "active",
       "model": "industrial",
-      "effectiveDate": null,
+      "effectiveDate": "2027-01-01",
       "endDate": null,
       "plannedDate": "",
       "note": "",
@@ -24633,7 +24630,9 @@
           "h": 82
         }
       },
-      "layout": "free"
+      "layout": "free",
+      "publishedAt": "2026-12-03T06:18:07.676Z",
+      "publishedBy": "@jinnaphas"
     },
     {
       "id": "v_nw0x1a9oqk",
