@@ -3543,7 +3543,9 @@ async function ghLoad(token = S.token) {
     let data;
     if (j.content && j.encoding === 'base64') data = JSON.parse(b64decode(j.content));
     else {
-      const raw = await gh(contentPath() + ref, { headers: { Accept: 'application/vnd.github.raw+json' } }, token);
+      // file over 1 MB: the contents API sends no content, so read the blob by its sha. A second read of the
+      // branch could answer with an older file than this sha, and saving that over the newer file loses work
+      const raw = await gh(`${repoPath()}/git/blobs/${j.sha}`, { headers: { Accept: 'application/vnd.github.raw+json' } }, token);
       data = typeof raw === 'string' ? JSON.parse(raw) : raw;
     }
     return { sha: j.sha, data };
@@ -3644,6 +3646,13 @@ function mergeData(base, local, remote) {
   });
   return { data: out, clashes };
 }
+// the app has no way to delete a company, so a company GitHub has and this browser lacks was added elsewhere:
+// keep it whatever the save path (merge, overwrite, or a browser that loaded before it was added)
+function keepCompanies(into, from) {
+  let n = 0;
+  ((from && from.companies) || []).forEach(c => { if (!into.companies.some(x => x.code === c.code)) { into.companies.push(clone(c)); n++; } });
+  return n;
+}
 function mergeRemote(r) {
   const remote = migrate(clone(r.data));
   return Object.assign(mergeData(S.base, S.data, remote), { remote });
@@ -3670,6 +3679,7 @@ function conflictModal(r, when, m = mergeRemote(r), message = '') {
       { label: 'บันทึกทับทั้งหมด', cls: 'danger', onClick: c => {
         c();
         S.sha = r.sha; S.base = m.remote;
+        if (keepCompanies(S.data, m.remote)) render();
         persistLocal();
         if (when === 'save') commitSave(`อัปเดตโครงสร้างองค์กร (บันทึกทับ) โดย @${S.user.login}`);
         else toast('เก็บการแก้ไขในเครื่องไว้ กด “บันทึก” เพื่อบันทึกทับใน GitHub');
@@ -3696,6 +3706,7 @@ async function commitSave(message, attempt = 0) {
   let saved = false;
   try {
     S.data.sample = false;
+    keepCompanies(S.data, S.base);
     S.data.updatedAt = nowISO();
     S.data.updatedBy = '@' + S.user.login;
     const json = JSON.stringify(S.data, null, 2);
