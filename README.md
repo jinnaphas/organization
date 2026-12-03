@@ -1,9 +1,9 @@
 # Org Structure Studio
 
 Web application (ไฟล์เดียว `index.html`) สำหรับออกแบบ จัดเก็บ และเปรียบเทียบโครงสร้างองค์กรของกลุ่มบริษัท
-PCC, PDE, PPP, SBP, PCE, PBI (เดิม PSL), PEM, PEMC, PSP
+PCC, PDE, PPP, SBP, PCE, PBI (เดิม PSL), PEM, PEMC, PSP, PPD
 
-> สถานะ: **Prototype** — โครงสร้างจริงของทั้ง 9 บริษัทนำเข้าจาก `Organization_Current_2026-2027.xlsx` (1 แท็บต่อ 1 บริษัท)
+> สถานะ: **Prototype** — โครงสร้างจริงของ 9 บริษัทแรกนำเข้าจาก `Organization_Current_2026-2027.xlsx` (1 แท็บต่อ 1 บริษัท) และเพิ่มแท็บ PPD (Pacific Prosperity Development) ภายหลัง
 > เก็บไว้ใน `data/org-structure.json` เป็นเวอร์ชัน Active ของแต่ละบริษัท ถ้าเปิดหน้าเว็บโดยไม่มีไฟล์นี้ จะแสดงข้อมูลตัวอย่างแทน
 
 ## ความสามารถหลัก
