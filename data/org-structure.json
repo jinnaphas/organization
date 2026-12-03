@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-03T02:44:24.188Z",
+  "updatedAt": "2026-12-03T02:48:01.707Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -16676,7 +16676,7 @@
       "basedOn": "v_psp_2026r3",
       "createdAt": "2026-10-16T02:18:37.847Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-03T02:43:46.527Z",
+      "updatedAt": "2026-12-03T02:47:12.356Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE SYSTEM & PROJECT CO., LTD. (PSP) 2027",
@@ -19335,10 +19335,10 @@
                       }
                     ],
                     "style": {
-                      "fill": "#FFFFFF",
+                      "fill": "#FBE5D6",
                       "line": "#70AD47",
                       "lw": 1.33,
-                      "text": "#000000",
+                      "text": "#FF0000",
                       "bold": true,
                       "size": 14,
                       "align": "l"
@@ -19349,7 +19349,8 @@
                       "y": 1504,
                       "w": 384,
                       "h": 67.5
-                    }
+                    },
+                    "hl": true
                   },
                   {
                     "id": "n_884j8thh1y",
