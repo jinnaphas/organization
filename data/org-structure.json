@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-03T03:50:27.352Z",
+  "updatedAt": "2026-12-03T06:24:07.198Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -49,6 +49,11 @@
       "code": "PSP",
       "nameTh": "",
       "nameEn": "Precise System & Project Co., Ltd."
+    },
+    {
+      "code": "PPD",
+      "nameTh": "",
+      "nameEn": "Pacific Prosperity Development Co., Ltd."
     }
   ],
   "versions": [
