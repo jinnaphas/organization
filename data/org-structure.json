@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-03T03:09:41.553Z",
+  "updatedAt": "2026-12-03T03:50:27.352Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -28338,7 +28338,7 @@
       "basedOn": "v_dy5dd59e3b",
       "createdAt": "2026-12-03T03:06:08.949Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-03T03:06:08.949Z",
+      "updatedAt": "2026-12-03T03:50:01.705Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE SYSTEM & PROJECT CO., LTD. (PSP) 2027",
@@ -29034,9 +29034,9 @@
                     "link": "#ED7D31",
                     "box": {
                       "x": 1112,
-                      "y": 926,
+                      "y": 1083,
                       "w": 341.4,
-                      "h": 59.799999999999955
+                      "h": 63.799999999999955
                     }
                   },
                   {
@@ -29051,7 +29051,39 @@
                     "staff": false,
                     "layout": "auto",
                     "note": "",
-                    "children": [],
+                    "children": [
+                      {
+                        "id": "n_egoaahkt3l",
+                        "type": "office",
+                        "name": "Intelligent Layer Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#ED7D31",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#ED7D31",
+                        "box": {
+                          "x": 1136,
+                          "y": 1004,
+                          "w": 316.3,
+                          "h": 60
+                        },
+                        "hl": true
+                      }
+                    ],
                     "style": {
                       "fill": null,
                       "line": "#ED7D31",
@@ -29064,7 +29096,7 @@
                     "link": "#ED7D31",
                     "box": {
                       "x": 1112,
-                      "y": 999,
+                      "y": 925,
                       "w": 340.3,
                       "h": 64
                     }
@@ -29425,7 +29457,7 @@
                               "x": 1551.1,
                               "y": 1287,
                               "w": 351.8,
-                              "h": 49
+                              "h": 53
                             },
                             "hl": true
                           }
@@ -31127,7 +31159,7 @@
                       {
                         "id": "n_rwn8088jgj",
                         "type": "office",
-                        "name": "System Architecture & Proposal Section",
+                        "name": "System Architecture & Engineering Proposal Section",
                         "nameEn": "",
                         "code": "",
                         "title": "",
