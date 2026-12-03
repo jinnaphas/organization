@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-03T02:48:01.707Z",
+  "updatedAt": "2026-12-03T03:06:01.349Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -16676,7 +16676,7 @@
       "basedOn": "v_psp_2026r3",
       "createdAt": "2026-10-16T02:18:37.847Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-03T02:47:12.356Z",
+      "updatedAt": "2026-12-03T02:58:59.990Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE SYSTEM & PROJECT CO., LTD. (PSP) 2027",
@@ -19233,7 +19233,7 @@
                   {
                     "id": "n_09xpd2brq2",
                     "type": "office",
-                    "name": "Enterprise Customer & Partner Solutions Division (PSP105)",
+                    "name": "Wholesale Distribution & Logistic Business (PSP105)",
                     "nameEn": "",
                     "code": "",
                     "title": "",
@@ -19246,7 +19246,7 @@
                       {
                         "id": "n_7k3lh0dlbw",
                         "type": "office",
-                        "name": "Global Sourcing and Products Trade Management",
+                        "name": "Product & Partner Management Platform Section",
                         "nameEn": "",
                         "code": "",
                         "title": "",
@@ -19257,10 +19257,10 @@
                         "note": "",
                         "children": [],
                         "style": {
-                          "fill": "#FFFFFF",
+                          "fill": "#FBE5D6",
                           "line": "#70AD47",
                           "lw": 1.33,
-                          "text": "#000000",
+                          "text": "#FF0000",
                           "bold": false,
                           "size": 12,
                           "align": "l"
@@ -19271,12 +19271,13 @@
                           "y": 1584,
                           "w": 360,
                           "h": 67.5
-                        }
+                        },
+                        "hl": true
                       },
                       {
                         "id": "n_ff4od4e552",
                         "type": "office",
-                        "name": "Global Sourcing and Project Sales Section & Project Management",
+                        "name": "Inventory and Logistic Team Management Section",
                         "nameEn": "",
                         "code": "",
                         "title": "",
@@ -19287,10 +19288,10 @@
                         "note": "",
                         "children": [],
                         "style": {
-                          "fill": "#FFFFFF",
+                          "fill": "#FBE5D6",
                           "line": "#70AD47",
                           "lw": 1.33,
-                          "text": "#000000",
+                          "text": "#FF0000",
                           "bold": false,
                           "size": 12,
                           "align": "l"
@@ -19301,12 +19302,13 @@
                           "y": 1661.5,
                           "w": 360,
                           "h": 67.5
-                        }
+                        },
+                        "hl": true
                       },
                       {
                         "id": "n_ea0oilelx1",
                         "type": "office",
-                        "name": "Contract Execution & Customer Service Management",
+                        "name": "Aftersales Service for Total Life Cycle Costing Section",
                         "nameEn": "",
                         "code": "",
                         "title": "",
@@ -19317,10 +19319,10 @@
                         "note": "",
                         "children": [],
                         "style": {
-                          "fill": "#FFFFFF",
+                          "fill": "#FBE5D6",
                           "line": "#70AD47",
                           "lw": 1.33,
-                          "text": "#000000",
+                          "text": "#FF0000",
                           "bold": false,
                           "size": 12,
                           "align": "l"
@@ -19331,7 +19333,8 @@
                           "y": 1739,
                           "w": 360,
                           "h": 61
-                        }
+                        },
+                        "hl": true
                       }
                     ],
                     "style": {
@@ -19886,7 +19889,101 @@
                     "staff": true,
                     "layout": "auto",
                     "note": "",
-                    "children": [],
+                    "children": [
+                      {
+                        "id": "n_h9zw3qjz9a",
+                        "type": "office",
+                        "name": "Global Sourcing and Products Trade Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2928,
+                          "y": 1975.5,
+                          "w": 372,
+                          "h": 67.5
+                        },
+                        "hl": true
+                      },
+                      {
+                        "id": "n_d3b6jclfkq",
+                        "type": "office",
+                        "name": "Global Sourcing and Project Sales Section & Project Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2928,
+                          "y": 2055,
+                          "w": 372,
+                          "h": 67.5
+                        },
+                        "hl": true
+                      },
+                      {
+                        "id": "n_aetbyjlrrx",
+                        "type": "office",
+                        "name": "Contract Execution & Customer Service Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2928,
+                          "y": 2134.5,
+                          "w": 372,
+                          "h": 67.5
+                        },
+                        "hl": true
+                      }
+                    ],
                     "style": {
                       "fill": "#FBE5D6",
                       "line": "#70AD47",
@@ -19899,7 +19996,7 @@
                     "link": "#70AD47",
                     "box": {
                       "x": 2904,
-                      "y": 1964,
+                      "y": 1895,
                       "w": 396,
                       "h": 67.5
                     },
