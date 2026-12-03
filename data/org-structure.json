@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-03T02:41:28.741Z",
+  "updatedAt": "2026-12-03T02:44:24.188Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -16676,7 +16676,7 @@
       "basedOn": "v_psp_2026r3",
       "createdAt": "2026-10-16T02:18:37.847Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-11-24T08:02:11.308Z",
+      "updatedAt": "2026-12-03T02:43:46.527Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE SYSTEM & PROJECT CO., LTD. (PSP) 2027",
@@ -17614,36 +17614,6 @@
                               "w": 347.5,
                               "h": 46.1
                             }
-                          },
-                          {
-                            "id": "n_psp_113",
-                            "type": "section",
-                            "name": "Communication System & Integration Engineering Section",
-                            "nameEn": "",
-                            "code": "",
-                            "title": "",
-                            "head": "",
-                            "hc": 0,
-                            "staff": false,
-                            "layout": "auto",
-                            "note": "",
-                            "children": [],
-                            "style": {
-                              "fill": "#FFFFFF",
-                              "line": "#70AD47",
-                              "lw": 1.33,
-                              "text": "#000000",
-                              "bold": false,
-                              "size": 12,
-                              "align": "l"
-                            },
-                            "link": "#70AD47",
-                            "box": {
-                              "x": 1546.7,
-                              "y": 1031.5,
-                              "w": 354.8,
-                              "h": 53
-                            }
                           }
                         ],
                         "style": {
@@ -17701,7 +17671,7 @@
                             "link": "#70AD47",
                             "box": {
                               "x": 1549.6,
-                              "y": 1198.1,
+                              "y": 1117.1,
                               "w": 351.9,
                               "h": 40.8
                             }
@@ -17731,7 +17701,7 @@
                             "link": "#70AD47",
                             "box": {
                               "x": 1550.7,
-                              "y": 1248.3,
+                              "y": 1176.3,
                               "w": 352.2,
                               "h": 39.3
                             }
@@ -17761,10 +17731,41 @@
                             "link": "#70AD47",
                             "box": {
                               "x": 1551.1,
-                              "y": 1299.7,
+                              "y": 1230.7,
                               "w": 351.8,
                               "h": 43.3
                             }
+                          },
+                          {
+                            "id": "n_sd2yi88p7q",
+                            "type": "office",
+                            "name": "Communication System & Integration Engineering Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": true,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FBE5D6",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#FF0000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1551.1,
+                              "y": 1287,
+                              "w": 351.8,
+                              "h": 49
+                            },
+                            "hl": true
                           }
                         ],
                         "style": {
@@ -17779,7 +17780,7 @@
                         "link": "#70AD47",
                         "box": {
                           "x": 1524.5,
-                          "y": 1129.2,
+                          "y": 1043.2,
                           "w": 378.7,
                           "h": 57.6
                         }
