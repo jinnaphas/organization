@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-03T03:06:01.349Z",
+  "updatedAt": "2026-12-03T03:08:47.241Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -28412,6 +28412,3653 @@
           "x": 1136.5,
           "y": 194.4,
           "w": 498.6,
+          "h": 82
+        }
+      },
+      "layout": "free"
+    },
+    {
+      "id": "v_l9fid23e0l",
+      "companyCode": "PSP",
+      "versionNo": 3,
+      "name": "ร่างโครงสร้างองค์กร พ.ศ. 2570",
+      "status": "draft",
+      "model": "industrial",
+      "effectiveDate": null,
+      "endDate": null,
+      "plannedDate": "",
+      "note": "",
+      "approvalRef": "",
+      "basedOn": "v_dy5dd59e3b",
+      "createdAt": "2026-12-03T03:06:08.949Z",
+      "createdBy": "@jinnaphas",
+      "updatedAt": "2026-12-03T03:06:08.949Z",
+      "updatedBy": "@jinnaphas",
+      "doc": {
+        "title": "PRECISE SYSTEM & PROJECT CO., LTD. (PSP) 2027",
+        "titleColor": "#FF0000",
+        "titleSize": 44,
+        "legendSize": 28,
+        "footerSize": 16,
+        "frameBoxes": {
+          "title": {
+            "x": 24,
+            "y": 24,
+            "w": 3410.2,
+            "h": 141.7
+          },
+          "legend": {
+            "x": 213,
+            "y": 1966.7,
+            "w": 724.7,
+            "h": 105.8
+          },
+          "footer": [
+            {
+              "x": 34.7,
+              "y": 2167.2,
+              "w": 534.6,
+              "h": 153.5
+            },
+            {
+              "x": 569.9,
+              "y": 2166.5,
+              "w": 534.6,
+              "h": 153.5
+            },
+            {
+              "x": 1105.1,
+              "y": 2166.5,
+              "w": 534.6,
+              "h": 153.5
+            },
+            {
+              "x": 1640.3,
+              "y": 2166.5,
+              "w": 587.2,
+              "h": 153.5
+            },
+            {
+              "x": 2229.3,
+              "y": 2167.1,
+              "w": 587.2,
+              "h": 153.5
+            },
+            {
+              "x": 2819.1,
+              "y": 2167.1,
+              "w": 587.2,
+              "h": 153.5
+            }
+          ]
+        },
+        "footer": [
+          [
+            "REVENUE STREAM : INTELLIGENCE GRID"
+          ],
+          [
+            "REVISIONS of Year : No.0"
+          ],
+          [
+            "DATE: Jan 1, 2027"
+          ],
+          [
+            "OFFER",
+            "_____________/__________________/_____________",
+            "( COO/CTO/CFO)"
+          ],
+          [
+            "VERIFIED",
+            "__________________________________",
+            "( CEO-RS)"
+          ],
+          [
+            "APPROVED",
+            "__________________________________",
+            "( CEO)"
+          ]
+        ],
+        "legend": "PSP = Precise System & Project Co., Ltd."
+      },
+      "root": {
+        "id": "n_psp_2",
+        "type": "board",
+        "name": "Board of Director (BOD)",
+        "nameEn": "",
+        "code": "BOD",
+        "title": "",
+        "head": "",
+        "hc": 0,
+        "staff": false,
+        "layout": "auto",
+        "note": "",
+        "children": [
+          {
+            "id": "n_psp_3",
+            "type": "executive",
+            "name": "Chief Executive Officer (CEO)",
+            "nameEn": "",
+            "code": "CEO",
+            "title": "",
+            "head": "",
+            "hc": 0,
+            "staff": false,
+            "layout": "auto",
+            "note": "",
+            "children": [
+              {
+                "id": "n_psp_9",
+                "type": "executive",
+                "name": "Chief Financial Officer (CFO)",
+                "nameEn": "",
+                "code": "CFO",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [
+                  {
+                    "id": "n_psp_51",
+                    "type": "department",
+                    "name": "Accounting Management",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_psp_52",
+                        "type": "department",
+                        "name": "Financial Analysis , Budgeting & Reporting Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#4472C4",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#4472C4",
+                        "box": {
+                          "x": 293.8,
+                          "y": 647.9,
+                          "w": 311,
+                          "h": 38.3
+                        }
+                      },
+                      {
+                        "id": "n_psp_53",
+                        "type": "department",
+                        "name": "Financial Statement Preparation Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#4472C4",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#4472C4",
+                        "box": {
+                          "x": 291.7,
+                          "y": 695.1,
+                          "w": 313.2,
+                          "h": 40.1
+                        }
+                      },
+                      {
+                        "id": "n_psp_57",
+                        "type": "department",
+                        "name": "Managerial & Cost Accounting Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#4472C4",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#4472C4",
+                        "box": {
+                          "x": 291.8,
+                          "y": 745.6,
+                          "w": 313.1,
+                          "h": 45.2
+                        }
+                      },
+                      {
+                        "id": "n_psp_58",
+                        "type": "department",
+                        "name": "Tax Accounting Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#4472C4",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#4472C4",
+                        "box": {
+                          "x": 291.8,
+                          "y": 809,
+                          "w": 314.8,
+                          "h": 41.3
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#4472C4",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": false,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "link": "#4472C4",
+                    "box": {
+                      "x": 253.3,
+                      "y": 574.9,
+                      "w": 351.1,
+                      "h": 55.5
+                    }
+                  },
+                  {
+                    "id": "n_psp_54",
+                    "type": "department",
+                    "name": "Financial Management",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_psp_56",
+                        "type": "department",
+                        "name": "Finance Operation Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#4472C4",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#4472C4",
+                        "box": {
+                          "x": 288.9,
+                          "y": 935.6,
+                          "w": 315.2,
+                          "h": 41.9
+                        }
+                      },
+                      {
+                        "id": "n_psp_55",
+                        "type": "department",
+                        "name": "Finance Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#4472C4",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#4472C4",
+                        "box": {
+                          "x": 293.5,
+                          "y": 990.2,
+                          "w": 314.4,
+                          "h": 46.9
+                        }
+                      },
+                      {
+                        "id": "n_psp_36",
+                        "type": "department",
+                        "name": "Acquire, Construct & Manage Assets",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#4472C4",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#4472C4",
+                        "box": {
+                          "x": 293.5,
+                          "y": 1060,
+                          "w": 314,
+                          "h": 48.2
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#4472C4",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#4472C4",
+                    "box": {
+                      "x": 252.3,
+                      "y": 864.7,
+                      "w": 352.5,
+                      "h": 55.9
+                    }
+                  }
+                ],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#4472C4",
+                  "lw": 1.33,
+                  "text": "#000000",
+                  "bold": true,
+                  "size": 18,
+                  "align": "c"
+                },
+                "link": "#4472C4",
+                "box": {
+                  "x": 183.7,
+                  "y": 475.1,
+                  "w": 420.5,
+                  "h": 81.9
+                }
+              },
+              {
+                "id": "n_psp_14",
+                "type": "office",
+                "name": "Project Management Office (PMO)",
+                "nameEn": "",
+                "code": "PMO",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#4472C4",
+                  "lw": 1.33,
+                  "text": "#000000",
+                  "bold": false,
+                  "size": 12,
+                  "align": "l"
+                },
+                "link": "#4472C4",
+                "box": {
+                  "x": 684,
+                  "y": 1066,
+                  "w": 340,
+                  "h": 70.5
+                }
+              },
+              {
+                "id": "n_psp_17",
+                "type": "department",
+                "name": "Risk and Compliance Management",
+                "nameEn": "",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "รับผิดชอบกำหนดกรอบและกำกับดูแลการบริหารความเสี่ยงทั่วทั้งองค์กร ครอบคลุมความเสี่ยงด้านกลยุทธ์ ธุรกิจ การเงิน การดำเนินงาน และการปฏิบัติตามกฎหมายและข้อกำหนดที่เกี่ยวข้อง รวมถึงส่งเสริมการกำกับดูแลกิจการที่ดี ประเมินความเพียงพอของระบบควบคุมภายใน ติดตามมาตรการป้องกันและลดความเสี่ยง ตลอดจนรายงานสถานะความเสี่ยงและการปฏิบัติตามกฎระเบียบต่อผู้บริหาร เพื่อสนับสนุนการดำเนินธุรกิจอย่างโปร่งใส มีประสิทธิภาพ และเติบโตอย่างยั่งยืน",
+                "children": [],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#4472C4",
+                  "lw": 1.33,
+                  "text": "#000000",
+                  "bold": false,
+                  "size": 12,
+                  "align": "l"
+                },
+                "link": "#4472C4",
+                "box": {
+                  "x": 680,
+                  "y": 1149.2,
+                  "w": 344,
+                  "h": 70.79999999999995
+                }
+              },
+              {
+                "id": "n_psp_18",
+                "type": "department",
+                "name": "ESG & Sustainable Development and Safety Management",
+                "nameEn": "",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "รับผิดชอบกำหนดกลยุทธ์ นโยบาย และขับเคลื่อนการดำเนินงานด้านสิ่งแวดล้อม สังคม และธรรมาภิบาล (ESG) รวมถึงการพัฒนาอย่างยั่งยืนและการบริหารอาชีวอนามัยและความปลอดภัยในการทำงาน กำกับดูแลการใช้ทรัพยากรและการจัดการผลกระทบต่อสิ่งแวดล้อม ส่งเสริมความรับผิดชอบต่อสังคมและผู้มีส่วนได้ส่วนเสีย ติดตามการปฏิบัติตามกฎหมายและมาตรฐานที่เกี่ยวข้อง ตลอดจนประเมินผลและรายงานผลการดำเนินงาน เพื่อสร้างความปลอดภัย ลดความเสี่ยง และสนับสนุนการเติบโตอย่างยั่งยืนขององค์กร",
+                "children": [],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#4472C4",
+                  "lw": 1.33,
+                  "text": "#000000",
+                  "bold": false,
+                  "size": 12,
+                  "align": "l"
+                },
+                "link": "#4472C4",
+                "box": {
+                  "x": 679.8,
+                  "y": 1237,
+                  "w": 344.20000000000005,
+                  "h": 76
+                }
+              },
+              {
+                "id": "n_psp_5",
+                "type": "executive",
+                "name": "Chief Technology Officer (CTO)",
+                "nameEn": "",
+                "code": "CTO",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [
+                  {
+                    "id": "n_psp_19",
+                    "type": "office",
+                    "name": "Smart Grids Digital & Regional Development Solution Office",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#ED7D31",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#ED7D31",
+                    "box": {
+                      "x": 1094.8,
+                      "y": 576,
+                      "w": 363.6,
+                      "h": 72.60000000000002
+                    }
+                  },
+                  {
+                    "id": "n_psp_79",
+                    "type": "department",
+                    "name": "Digital Engineering and Development Management",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_psp_120",
+                        "type": "team",
+                        "name": "Model Base System Engineering and Software & Tools Support Team",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#ED7D31",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#ED7D31",
+                        "box": {
+                          "x": 1135.8,
+                          "y": 731.7,
+                          "w": 319.3,
+                          "h": 48.299999999999955
+                        }
+                      },
+                      {
+                        "id": "n_psp_211",
+                        "type": "team",
+                        "name": "Organization Project Enabling Processes Team",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#ED7D31",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#ED7D31",
+                        "box": {
+                          "x": 1135.9,
+                          "y": 794.4,
+                          "w": 320.7,
+                          "h": 49.60000000000002
+                        }
+                      },
+                      {
+                        "id": "n_psp_212",
+                        "type": "section",
+                        "name": "Standard & Compliance Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#ED7D31",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#ED7D31",
+                        "box": {
+                          "x": 1135.7,
+                          "y": 854.5,
+                          "w": 322.5,
+                          "h": 54.5
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#ED7D31",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#ED7D31",
+                    "box": {
+                      "x": 1116.5,
+                      "y": 660,
+                      "w": 341.7,
+                      "h": 60.89999999999998
+                    }
+                  },
+                  {
+                    "id": "n_psp_22",
+                    "type": "department",
+                    "name": "Testing and Laboratory and Calibration",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#ED7D31",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": false,
+                      "size": 12,
+                      "align": "l"
+                    },
+                    "link": "#ED7D31",
+                    "box": {
+                      "x": 1112,
+                      "y": 926,
+                      "w": 341.4,
+                      "h": 59.799999999999955
+                    }
+                  },
+                  {
+                    "id": "n_psp_220",
+                    "type": "line",
+                    "name": "Agentic SGAM Lab Business",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": null,
+                      "line": "#ED7D31",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#ED7D31",
+                    "box": {
+                      "x": 1112,
+                      "y": 999,
+                      "w": 340.3,
+                      "h": 64
+                    }
+                  }
+                ],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#ED7D31",
+                  "lw": 1.33,
+                  "text": "#000000",
+                  "bold": true,
+                  "size": 18,
+                  "align": "c"
+                },
+                "link": "#ED7D31",
+                "box": {
+                  "x": 1058.4,
+                  "y": 477.4,
+                  "w": 413.4,
+                  "h": 82.3
+                }
+              },
+              {
+                "id": "n_psp_8",
+                "type": "executive",
+                "name": "Chief Operating Officer (COO)",
+                "nameEn": "",
+                "code": "COO",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [
+                  {
+                    "id": "n_psp_20",
+                    "type": "line",
+                    "name": "SCADA Digital Engineering Business (PSP101)",
+                    "nameEn": "",
+                    "code": "PSP101",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_psp_109",
+                        "type": "division",
+                        "name": "SCADA Business Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_108",
+                            "type": "section",
+                            "name": "Sale and Operation Management Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1549.2,
+                              "y": 733.9,
+                              "w": 343.8,
+                              "h": 41.8
+                            }
+                          },
+                          {
+                            "id": "n_psp_107",
+                            "type": "section",
+                            "name": "Proposal & Engineering Section (SCADA Digital Engineering)",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1549.2,
+                              "y": 784.1,
+                              "w": 350.6,
+                              "h": 49.2
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 15,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1525.4,
+                          "y": 665.2,
+                          "w": 371.1,
+                          "h": 60.2
+                        }
+                      },
+                      {
+                        "id": "n_psp_105",
+                        "type": "division",
+                        "name": "SCADA Engineering and Solution Delivery Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_112",
+                            "type": "department",
+                            "name": "Functional Engineering Management",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1546.7,
+                              "y": 922.6,
+                              "w": 353,
+                              "h": 44.7
+                            }
+                          },
+                          {
+                            "id": "n_psp_111",
+                            "type": "section",
+                            "name": "Software Engineering Section(Application, Software Engineering)",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1545.6,
+                              "y": 976.6,
+                              "w": 347.5,
+                              "h": 46.1
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 15,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1525.2,
+                          "y": 849.8,
+                          "w": 373.3,
+                          "h": 58.6
+                        }
+                      },
+                      {
+                        "id": "n_psp_116",
+                        "type": "division",
+                        "name": "Product Management (R&D and Digital Innovation) Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_117",
+                            "type": "section",
+                            "name": "Product Management Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1549.6,
+                              "y": 1117.1,
+                              "w": 351.9,
+                              "h": 40.8
+                            }
+                          },
+                          {
+                            "id": "n_psp_118",
+                            "type": "section",
+                            "name": "R&D and Digital Innovation Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1550.7,
+                              "y": 1176.3,
+                              "w": 352.2,
+                              "h": 39.3
+                            }
+                          },
+                          {
+                            "id": "n_psp_119",
+                            "type": "section",
+                            "name": "Standard & Compliance Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1551.1,
+                              "y": 1230.7,
+                              "w": 351.8,
+                              "h": 43.3
+                            }
+                          },
+                          {
+                            "id": "n_sd2yi88p7q",
+                            "type": "office",
+                            "name": "Communication System & Integration Engineering Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": true,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FBE5D6",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#FF0000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1551.1,
+                              "y": 1287,
+                              "w": 351.8,
+                              "h": 49
+                            },
+                            "hl": true
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 15,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1524.5,
+                          "y": 1043.2,
+                          "w": 378.7,
+                          "h": 57.6
+                        }
+                      },
+                      {
+                        "id": "n_psp_110",
+                        "type": "division",
+                        "name": "Project Management Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_114",
+                            "type": "section",
+                            "name": "Project Management Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1548.2,
+                              "y": 1430.9,
+                              "w": 354.1,
+                              "h": 41.2
+                            }
+                          },
+                          {
+                            "id": "n_psp_115",
+                            "type": "section",
+                            "name": "Testing & Commissioning Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1548.2,
+                              "y": 1482.1,
+                              "w": 352.7,
+                              "h": 44.4
+                            }
+                          },
+                          {
+                            "id": "n_psp_106",
+                            "type": "section",
+                            "name": "Service, Maintanance and Customer Relationship Management Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1547.4,
+                              "y": 1537.3,
+                              "w": 354.1,
+                              "h": 52.5
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 15,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1525.6,
+                          "y": 1363.8,
+                          "w": 377.3,
+                          "h": 55.2
+                        }
+                      },
+                      {
+                        "id": "n_psp_69",
+                        "type": "division",
+                        "name": "Production Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_70",
+                            "type": "section",
+                            "name": "Production Management Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1545.3,
+                              "y": 1675.7,
+                              "w": 356.2,
+                              "h": 47.9
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1515.1,
+                          "y": 1612,
+                          "w": 388,
+                          "h": 55.6
+                        }
+                      },
+                      {
+                        "id": "n_psp_71",
+                        "type": "division",
+                        "name": "Quality Assurance Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_72",
+                            "type": "section",
+                            "name": "Vendor Assurance Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1541,
+                              "y": 1799.7,
+                              "w": 361.5,
+                              "h": 38.5
+                            }
+                          },
+                          {
+                            "id": "n_psp_73",
+                            "type": "section",
+                            "name": "In-Process Quality Control Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1542.5,
+                              "y": 1847.8,
+                              "w": 360.5,
+                              "h": 38.9
+                            }
+                          },
+                          {
+                            "id": "n_psp_74",
+                            "type": "section",
+                            "name": "Repair Service Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 1542.5,
+                              "y": 1894.8,
+                              "w": 360.7,
+                              "h": 38.9
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1512.5,
+                          "y": 1740.3,
+                          "w": 390.7,
+                          "h": 51.6
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 1491.7,
+                      "y": 589.3,
+                      "w": 408.2,
+                      "h": 65.6
+                    }
+                  },
+                  {
+                    "id": "n_psp_38",
+                    "type": "line",
+                    "name": "Power System & Regional Development Business (PSP102)",
+                    "nameEn": "",
+                    "code": "PSP102",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_psp_104",
+                        "type": "section",
+                        "name": "HR & Workforce Development Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2023,
+                          "y": 667.1,
+                          "w": 325.7,
+                          "h": 48.3
+                        }
+                      },
+                      {
+                        "id": "n_psp_63",
+                        "type": "division",
+                        "name": "Overhead and Underground Power Transmission & Distribution Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_82",
+                            "type": "section",
+                            "name": "Sale and Operation Management Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2029.1,
+                              "y": 791.6,
+                              "w": 321,
+                              "h": 41.6
+                            }
+                          },
+                          {
+                            "id": "n_psp_77",
+                            "type": "section",
+                            "name": "Proposal & Engineering Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2028.9,
+                              "y": 841.9,
+                              "w": 321.9,
+                              "h": 42.7
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 15,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1976.6,
+                          "y": 726.2,
+                          "w": 372.7,
+                          "h": 56.1
+                        }
+                      },
+                      {
+                        "id": "n_psp_39",
+                        "type": "division",
+                        "name": "Substation Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_40",
+                            "type": "section",
+                            "name": "Sale and Operation Management Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2026.8,
+                              "y": 961.1,
+                              "w": 323.3,
+                              "h": 40.8
+                            }
+                          },
+                          {
+                            "id": "n_psp_91",
+                            "type": "section",
+                            "name": "Proposal & Engineering Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2026.8,
+                              "y": 1014.8,
+                              "w": 323.5,
+                              "h": 42.4
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 15,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1976.6,
+                          "y": 895.1,
+                          "w": 372.3,
+                          "h": 57.8
+                        }
+                      },
+                      {
+                        "id": "n_psp_41",
+                        "type": "division",
+                        "name": "Renewable Power Generation Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_92",
+                            "type": "section",
+                            "name": "Sale and Operation Management Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2026.1,
+                              "y": 1133.3,
+                              "w": 324,
+                              "h": 44.1
+                            }
+                          },
+                          {
+                            "id": "n_psp_93",
+                            "type": "section",
+                            "name": "Proposal & Engineering Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2025.9,
+                              "y": 1187.6,
+                              "w": 322.9,
+                              "h": 41.5
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 15,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1974.2,
+                          "y": 1068,
+                          "w": 376.4,
+                          "h": 53.3
+                        }
+                      },
+                      {
+                        "id": "n_psp_96",
+                        "type": "division",
+                        "name": "Engineering Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_97",
+                            "type": "section",
+                            "name": "Digital Engineering & System Integration Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2025.5,
+                              "y": 1305.4,
+                              "w": 325.2,
+                              "h": 38.7
+                            }
+                          },
+                          {
+                            "id": "n_psp_98",
+                            "type": "section",
+                            "name": "Civil Engineering Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2023.7,
+                              "y": 1353.2,
+                              "w": 324.8,
+                              "h": 40
+                            }
+                          },
+                          {
+                            "id": "n_psp_99",
+                            "type": "section",
+                            "name": "M&E Engineering Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2023.1,
+                              "y": 1404.6,
+                              "w": 325.6,
+                              "h": 37.8
+                            }
+                          },
+                          {
+                            "id": "n_psp_130",
+                            "type": "section",
+                            "name": "P&ID and Control Engineering Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2023.7,
+                              "y": 1453.7,
+                              "w": 324.3,
+                              "h": 37.4
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 15,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1971.1,
+                          "y": 1244.7,
+                          "w": 377.8,
+                          "h": 48
+                        }
+                      },
+                      {
+                        "id": "n_psp_100",
+                        "type": "division",
+                        "name": "Project Management Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_psp_102",
+                            "type": "section",
+                            "name": "Project Management Section (Power System)",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2021.3,
+                              "y": 1561,
+                              "w": 326.5,
+                              "h": 45.7
+                            }
+                          },
+                          {
+                            "id": "n_psp_101",
+                            "type": "section",
+                            "name": "Service&Maintanace Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2021.3,
+                              "y": 1615.8,
+                              "w": 326.5,
+                              "h": 42.3
+                            }
+                          },
+                          {
+                            "id": "n_psp_103",
+                            "type": "section",
+                            "name": "Construction Equipment & Fleet Management Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": false,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2021.3,
+                              "y": 1669.9,
+                              "w": 326.3,
+                              "h": 48
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 15,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 1972.5,
+                          "y": 1501.8,
+                          "w": 375.1,
+                          "h": 49.4
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 1961.5,
+                      "y": 592.5,
+                      "w": 389.2,
+                      "h": 67.5
+                    }
+                  },
+                  {
+                    "id": "n_psp_42",
+                    "type": "line",
+                    "name": "AMI Business (PSP103)",
+                    "nameEn": "",
+                    "code": "PSP103",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_psp_45",
+                        "type": "section",
+                        "name": "Sale and Operation Management Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2462.3,
+                          "y": 662.6,
+                          "w": 326.4,
+                          "h": 43.9
+                        }
+                      },
+                      {
+                        "id": "n_psp_43",
+                        "type": "section",
+                        "name": "Product and Engineering Development Management Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2463.2,
+                          "y": 721.6,
+                          "w": 327,
+                          "h": 45.5
+                        }
+                      },
+                      {
+                        "id": "n_psp_50",
+                        "type": "section",
+                        "name": "Project Management Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2464.4,
+                          "y": 776,
+                          "w": 324.4,
+                          "h": 45.4
+                        }
+                      },
+                      {
+                        "id": "n_psp_46",
+                        "type": "section",
+                        "name": "Customer Value Management Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2464.4,
+                          "y": 830.4,
+                          "w": 324.4,
+                          "h": 45.1
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 2414.6,
+                      "y": 591.8,
+                      "w": 374.6,
+                      "h": 60.2
+                    }
+                  },
+                  {
+                    "id": "n_psp_47",
+                    "type": "line",
+                    "name": "Recurring Services & Digital Solutions Division (PSP107)",
+                    "nameEn": "",
+                    "code": "PSP105",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "สื่อถึงบริการต่อเนื่องตลอด 24 ชม. และงานด้านการตลาดดิจิทัล/Inbound)",
+                    "children": [
+                      {
+                        "id": "n_hq43noz8ix",
+                        "type": "office",
+                        "name": "Recurring Services Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": ".Recurring Services Section (ส่วนงานบริการลูกค้า) : รับแจ้ง · ติดตามงาน · ดูแลลูกค้าตามรอบสัญญา · ต่ออายุ/ขายเพิ่มจากฐานลูกค้าเดิม  -->แนว Service ที่ดูแล อุปกรณ์หลังจากการขายไปแล้วค่ะ / Tracking ดูแลสินทรัพย์ลุกค้า (MA) / และรับแจ้งเคส เวลาลูกค้าต้องการ เคลมสินค้า หรือแจ้งซ่อม (SLA)",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 2913,
+                          "y": 669,
+                          "w": 379,
+                          "h": 58
+                        },
+                        "link": "#70AD47",
+                        "hl": true
+                      },
+                      {
+                        "id": "n_6ikcvvzx44",
+                        "type": "office",
+                        "name": "Digital Solutions Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "2.Digital Solutions Section (หาจุดที่เติมชั้นดิจิทัลเข้า core product แล้วลูกค้าได้คุณค่าเพิ่ม) ; • สำรวจ core product ว่าจุดไหนเติมโซลูชันได้ (เช่น ติด sensor → Predictive Maintenance)\n• ออกแบบโซลูชันร่วมกับเจ้าของผลิตภัณฑ์\n• สร้าง Demand ผ่านช่องทางดิจิทัล (Inbound)\n• นำเสนอและขายโซลูชัน DE & STEM",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2912,
+                          "y": 739,
+                          "w": 380,
+                          "h": 56
+                        },
+                        "hl": true
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": true,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "box": {
+                      "x": 2882,
+                      "y": 591,
+                      "w": 414,
+                      "h": 68.39999999999998
+                    },
+                    "link": "#70AD47",
+                    "hl": true
+                  },
+                  {
+                    "id": "n_s3n296xe1n",
+                    "type": "office",
+                    "name": "High Quality Power System & EMS Business (PSP104)",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_elhvpyztw8",
+                        "type": "office",
+                        "name": "Total Customer Solution and Value Develiver Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_wsmtgy3eta",
+                            "type": "office",
+                            "name": "Customer Insights & Business Development Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": true,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2484,
+                              "y": 1037,
+                              "w": 312,
+                              "h": 56.5
+                            }
+                          },
+                          {
+                            "id": "n_plpz0e4cpm",
+                            "type": "office",
+                            "name": "Energy Economics & Carbon Market Strategy Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": true,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2484,
+                              "y": 1104.5,
+                              "w": 312,
+                              "h": 56.5
+                            }
+                          },
+                          {
+                            "id": "n_74c3bl4wv2",
+                            "type": "office",
+                            "name": "Digital Engineering & System Analysis Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": true,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2484,
+                              "y": 1172,
+                              "w": 312,
+                              "h": 56.5
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2460,
+                          "y": 968,
+                          "w": 336,
+                          "h": 56.5
+                        }
+                      },
+                      {
+                        "id": "n_kow9fv5wa8",
+                        "type": "office",
+                        "name": "Digital Engineering & EPC Delivery Division",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [
+                          {
+                            "id": "n_l547la7zju",
+                            "type": "office",
+                            "name": "System Architecture & Control Integration Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": true,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2496,
+                              "y": 1306,
+                              "w": 312,
+                              "h": 56.5
+                            }
+                          },
+                          {
+                            "id": "n_zqnjp29wle",
+                            "type": "office",
+                            "name": "EPC Project Execution Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": true,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2496,
+                              "y": 1371.5,
+                              "w": 312,
+                              "h": 56.5
+                            }
+                          },
+                          {
+                            "id": "n_6khbs9b851",
+                            "type": "office",
+                            "name": "Sensor and IoT Section",
+                            "nameEn": "",
+                            "code": "",
+                            "title": "",
+                            "head": "",
+                            "hc": 0,
+                            "staff": true,
+                            "layout": "auto",
+                            "note": "",
+                            "children": [],
+                            "style": {
+                              "fill": "#FFFFFF",
+                              "line": "#70AD47",
+                              "lw": 1.33,
+                              "text": "#000000",
+                              "bold": false,
+                              "size": 12,
+                              "align": "l"
+                            },
+                            "link": "#70AD47",
+                            "box": {
+                              "x": 2496,
+                              "y": 1437,
+                              "w": 312,
+                              "h": 56.5
+                            }
+                          }
+                        ],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2472,
+                          "y": 1241,
+                          "w": 336,
+                          "h": 56.5
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "box": {
+                      "x": 2432,
+                      "y": 886,
+                      "w": 372,
+                      "h": 67.5
+                    },
+                    "link": "#70AD47"
+                  },
+                  {
+                    "id": "n_09xpd2brq2",
+                    "type": "office",
+                    "name": "Wholesale Distribution & Logistic Business (PSP105)",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_7k3lh0dlbw",
+                        "type": "office",
+                        "name": "Product & Partner Management Platform Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2452,
+                          "y": 1584,
+                          "w": 360,
+                          "h": 67.5
+                        },
+                        "hl": true
+                      },
+                      {
+                        "id": "n_ff4od4e552",
+                        "type": "office",
+                        "name": "Inventory and Logistic Team Management Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2452,
+                          "y": 1661.5,
+                          "w": 360,
+                          "h": 67.5
+                        },
+                        "hl": true
+                      },
+                      {
+                        "id": "n_ea0oilelx1",
+                        "type": "office",
+                        "name": "Aftersales Service for Total Life Cycle Costing Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2452,
+                          "y": 1739,
+                          "w": 360,
+                          "h": 61
+                        },
+                        "hl": true
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 2432,
+                      "y": 1504,
+                      "w": 384,
+                      "h": 67.5
+                    },
+                    "hl": true
+                  },
+                  {
+                    "id": "n_884j8thh1y",
+                    "type": "office",
+                    "name": "SCIAM Business Division (PSP106)",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "ธุรกิจ Smart City / Smart District / นิคมอุตสาหกรรม ใช้กรอบสถาปัตยกรรม SCIAM แบบเดียวกับ SGAM, หาและปิดดีลโครงการ Smart City",
+                    "children": [
+                      {
+                        "id": "n_bjt7e0oxk5",
+                        "type": "office",
+                        "name": "System Architecture & Proposal Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "ออกแบบ Solution ตามชั้นของ SCIAM, ทำ Proposal, BOQ และราคา, ประสานกับ Agentic SGAM Lab (CTO) หรือ ทำ GIS, 3D City Model, Digital Twin, วิเคราะห์ข้อมูลเมือง, งาน Spatial และ Water Management, บริหารโครงการส่งมอบ",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2448,
+                          "y": 1893.5,
+                          "w": 372,
+                          "h": 54.5
+                        },
+                        "hl": true
+                      },
+                      {
+                        "id": "n_s885g4p36e",
+                        "type": "office",
+                        "name": "Project Execution Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "ติดตั้งและเชื่อมต่อ Sensor/IoT, เครือข่ายสื่อสาร, Platform กลาง, เชื่อมข้อมูลจาก AMI/SCADA/น้ำ",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2448,
+                          "y": 1960,
+                          "w": 372,
+                          "h": 57
+                        },
+                        "hl": true
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 2424,
+                      "y": 1817,
+                      "w": 396,
+                      "h": 67.5
+                    },
+                    "hl": true
+                  },
+                  {
+                    "id": "n_3d1l0v67er",
+                    "type": "office",
+                    "name": "Data Center Division (PSP108)",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "หาโครงการและออกแบบระดับ Concept\nออกแบบละเอียด ก่อสร้าง และทดสอบระบบ\nดูแลระบบหลังส่งมอบ เป็นรายได้ประจำ",
+                    "children": [
+                      {
+                        "id": "n_rwn8088jgj",
+                        "type": "office",
+                        "name": "System Architecture & Proposal Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "1. ออกแบบตามมาตรฐาน TIA-942 / Uptime Tier, วางเป้า PUE, ทำ Proposal และราคา\n2. MV/LV, UPS, Genset, ATS, Power Quality (ร่วมกับ PSP104), บริหารโครงการก่อสร้าง\n3. ดูแลระบบสำคัญเป็นกะ 24/7, ใช้ขั้นตอนมาตรฐานสำหรับงานปกติและเหตุฉุกเฉิน (MOP/EOP), รับมือเหตุขัดข้อง\n4. ดูแล DCIM/BMS, ระบบ Network และ Infra, Cyber Security และ Compliance (ISO 27001, PDPA) ตามที่ประชุมให้ตั้งทีม IT Governance",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2912,
+                          "y": 884,
+                          "w": 380,
+                          "h": 60
+                        },
+                        "hl": true
+                      },
+                      {
+                        "id": "n_p6t70u9hjz",
+                        "type": "office",
+                        "name": "Project Execution Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "ดูแลระบบสำคัญเป็นกะ 24/7, ใช้ขั้นตอนมาตรฐานสำหรับงานปกติและเหตุฉุกเฉิน (MOP/EOP), รับมือเหตุขัดข้อง หรือ ดูแล DCIM/BMS, ระบบ Network และ Infra, Cyber Security และ Compliance (ISO 27001, PDPA) ตามที่ประชุมให้ตั้งทีม IT Governance",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "hl": true,
+                        "box": {
+                          "x": 2912,
+                          "y": 954.5,
+                          "w": 380,
+                          "h": 61.5
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 2892,
+                      "y": 806,
+                      "w": 400,
+                      "h": 67.5
+                    },
+                    "hl": true
+                  },
+                  {
+                    "id": "n_unu60bd3kc",
+                    "type": "office",
+                    "name": "Total Customer Solution Revenue Stream Type Management (Acquisition, Agreement Process for DE)",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_yzvw2ee85s",
+                        "type": "office",
+                        "name": "Channel Member and key Account Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2916,
+                          "y": 1107.5,
+                          "w": 380,
+                          "h": 60.5
+                        }
+                      },
+                      {
+                        "id": "n_lpyk9uf1ug",
+                        "type": "office",
+                        "name": "Customer Value Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2916,
+                          "y": 1180,
+                          "w": 380,
+                          "h": 60.5
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 2892,
+                      "y": 1028,
+                      "w": 400,
+                      "h": 67.5
+                    }
+                  },
+                  {
+                    "id": "n_cis01zfsm5",
+                    "type": "office",
+                    "name": "Supply Chain Management (Supply, Agreement Process for DE)",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_60yekjh2s8",
+                        "type": "office",
+                        "name": "Equipment and Component for DE",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2924,
+                          "y": 1329,
+                          "w": 372,
+                          "h": 55.5
+                        }
+                      },
+                      {
+                        "id": "n_0upjthhold",
+                        "type": "office",
+                        "name": "Global Sourcing for DE",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2924,
+                          "y": 1397.5,
+                          "w": 372,
+                          "h": 55.5
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 2900,
+                      "y": 1253,
+                      "w": 396,
+                      "h": 67.5
+                    }
+                  },
+                  {
+                    "id": "n_lacykbiync",
+                    "type": "office",
+                    "name": "Commercial Advisory & Review Division",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_c9at32jzku",
+                        "type": "office",
+                        "name": "Tender & Contract Commercial Review Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2924,
+                          "y": 1547,
+                          "w": 372,
+                          "h": 67.5
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 2896,
+                      "y": 1467,
+                      "w": 400,
+                      "h": 67.5
+                    }
+                  },
+                  {
+                    "id": "n_zkjak5kl4j",
+                    "type": "office",
+                    "name": "Business Logistic & Vendor Management Division",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_kevgldlc9l",
+                        "type": "office",
+                        "name": "Business Logistic & Vendor Management Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2922,
+                          "y": 1708.5,
+                          "w": 372,
+                          "h": 67.5
+                        }
+                      },
+                      {
+                        "id": "n_w0th0qm69d",
+                        "type": "office",
+                        "name": "Warehouse & Packing Section",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2923,
+                          "y": 1788,
+                          "w": 372,
+                          "h": 67.5
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 2896,
+                      "y": 1628,
+                      "w": 396,
+                      "h": 67.5
+                    }
+                  },
+                  {
+                    "id": "n_yl2vzqhqsn",
+                    "type": "office",
+                    "name": "PPD (PSP100%)",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_h9zw3qjz9a",
+                        "type": "office",
+                        "name": "Global Sourcing and Products Trade Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2928,
+                          "y": 1975.5,
+                          "w": 372,
+                          "h": 67.5
+                        },
+                        "hl": true
+                      },
+                      {
+                        "id": "n_d3b6jclfkq",
+                        "type": "office",
+                        "name": "Global Sourcing and Project Sales Section & Project Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2928,
+                          "y": 2055,
+                          "w": 372,
+                          "h": 67.5
+                        },
+                        "hl": true
+                      },
+                      {
+                        "id": "n_aetbyjlrrx",
+                        "type": "office",
+                        "name": "Contract Execution & Customer Service Management",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#70AD47",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "link": "#70AD47",
+                        "box": {
+                          "x": 2928,
+                          "y": 2134.5,
+                          "w": 372,
+                          "h": 67.5
+                        },
+                        "hl": true
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#70AD47",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#70AD47",
+                    "box": {
+                      "x": 2904,
+                      "y": 1895,
+                      "w": 396,
+                      "h": 67.5
+                    },
+                    "hl": true
+                  }
+                ],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#70AD47",
+                  "lw": 1.33,
+                  "text": "#000000",
+                  "bold": true,
+                  "size": 18,
+                  "align": "c"
+                },
+                "link": "#70AD47",
+                "box": {
+                  "x": 1947.5,
+                  "y": 478.4,
+                  "w": 434.9,
+                  "h": 82.4
+                }
+              },
+              {
+                "id": "n_5pm2mf9l6w",
+                "type": "office",
+                "name": "Chief Strategy Officer (CSO)",
+                "nameEn": "",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": true,
+                "layout": "auto",
+                "note": "รับผิดชอบการกำหนดและขับเคลื่อนกลยุทธ์องค์กรให้สอดคล้องกับวิสัยทัศน์และเป้าหมายทางธุรกิจ วิเคราะห์โอกาสการเติบโต การลงทุน และการพัฒนาธุรกิจใหม่ บริหารกลุ่มธุรกิจและทรัพยากรเชิงกลยุทธ์ ตลอดจนผลักดันการเปลี่ยนแปลงองค์กรและติดตามผลการดำเนินงาน เพื่อเสริมสร้างขีดความสามารถในการแข่งขันและการเติบโตอย่างยั่งยืน",
+                "children": [
+                  {
+                    "id": "n_6j000zg4uc",
+                    "type": "office",
+                    "name": "Strategy, Business Development and Business Model and Agile Innovation Capital",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "รับผิดชอบการกำหนดและขับเคลื่อนกลยุทธ์องค์กร การวิเคราะห์และพัฒนาโอกาสทางธุรกิจใหม่ การออกแบบและพัฒนารูปแบบธุรกิจเพื่อสร้างแหล่งรายได้และคุณค่าใหม่ ตลอดจนการบริหารทุนด้านนวัตกรรมและส่งเสริมการพัฒนานวัตกรรมด้วยแนวคิด Agile รวมถึงการสร้างพันธมิตรเชิงกลยุทธ์และระบบนิเวศทางธุรกิจ เพื่อยกระดับขีดความสามารถในการแข่งขันและสร้างการเติบโตอย่างยั่งยืน",
+                    "children": [],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#4472C4",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": false,
+                      "size": 12,
+                      "align": "l"
+                    },
+                    "link": "#4472C4",
+                    "box": {
+                      "x": 696,
+                      "y": 579,
+                      "w": 332,
+                      "h": 64
+                    },
+                    "hl": true
+                  },
+                  {
+                    "id": "n_1dckk5gox4",
+                    "type": "office",
+                    "name": "Platform Ecosystem and Relationship Capital",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "รับผิดชอบกำหนดกลยุทธ์และบริหารจัดการระบบนิเวศทางธุรกิจ (Business Ecosystem) สร้างและพัฒนาเครือข่ายพันธมิตรเชิงกลยุทธ์ เชื่อมโยงทรัพยากร องค์ความรู้ เทคโนโลยี และศักยภาพของผู้มีส่วนได้ส่วนเสียทั้งภายในและภายนอกองค์กร ตลอดจนส่งเสริมความร่วมมือและพัฒนาโอกาสทางธุรกิจ เพื่อสร้างคุณค่าร่วมกัน เพิ่มขีดความสามารถในการแข่งขัน และสนับสนุนการเติบโตอย่างยั่งยืน",
+                    "children": [],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#4472C4",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": false,
+                      "size": 12,
+                      "align": "l"
+                    },
+                    "link": "#4472C4",
+                    "hl": true,
+                    "box": {
+                      "x": 701,
+                      "y": 953,
+                      "w": 328,
+                      "h": 64
+                    }
+                  },
+                  {
+                    "id": "n_ga4bqvh2lj",
+                    "type": "office",
+                    "name": "Augmented Human Capital Management",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "รับผิดชอบกำหนดกลยุทธ์และบริหารการพัฒนาทุนมนุษย์ให้สอดคล้องกับทิศทางและเป้าหมายองค์กร วางแผนกำลังคนและขีดความสามารถในอนาคต ยกระดับศักยภาพบุคลากรด้วย Digital, AI และ Automation พัฒนาบุคลากรศักยภาพสูง เส้นทางความก้าวหน้าในอาชีพและผู้นำทุกระดับ ตลอดจนส่งเสริมระบบบริหารผลงาน การใช้ข้อมูลทุนมนุษย์ และการเปลี่ยนแปลงองค์กร เพื่อเพิ่มผลิตภาพ ขีดความสามารถในการแข่งขัน และการเติบโตอย่างยั่งยืน",
+                    "children": [],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#4472C4",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": false,
+                      "size": 12,
+                      "align": "l"
+                    },
+                    "link": "#4472C4",
+                    "hl": true,
+                    "box": {
+                      "x": 700,
+                      "y": 652,
+                      "w": 328,
+                      "h": 64
+                    }
+                  },
+                  {
+                    "id": "n_73wlrnhfal",
+                    "type": "office",
+                    "name": "Customer Capital Development",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "รับผิดชอบกำหนดกลยุทธ์และบริหารประสบการณ์ลูกค้าตลอดวงจรธุรกิจ วิเคราะห์ข้อมูลและความต้องการลูกค้า เพื่อพัฒนาคุณค่าของผลิตภัณฑ์และบริการ ตลอดจนกำหนดกลยุทธ์และบริหารทุนแพลตฟอร์มทางธุรกิจ เชื่อมโยงข้อมูล เทคโนโลยี ลูกค้า และพันธมิตร เพื่อยกระดับประสบการณ์ลูกค้า สร้างโอกาสทางธุรกิจและรายได้ต่อเนื่อง เพิ่มขีดความสามารถในการแข่งขัน และสนับสนุนการเติบโตอย่างยั่งยืน",
+                    "children": [],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#4472C4",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": false,
+                      "size": 12,
+                      "align": "l"
+                    },
+                    "link": "#4472C4",
+                    "hl": true,
+                    "box": {
+                      "x": 703,
+                      "y": 875,
+                      "w": 325,
+                      "h": 64
+                    }
+                  },
+                  {
+                    "id": "n_1zep832qbo",
+                    "type": "office",
+                    "name": "Agentic Organization Development & Information Capital",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#4472C4",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": false,
+                      "size": 12,
+                      "align": "l"
+                    },
+                    "link": "#4472C4",
+                    "hl": true,
+                    "box": {
+                      "x": 704,
+                      "y": 800,
+                      "w": 324,
+                      "h": 64
+                    }
+                  },
+                  {
+                    "id": "n_qp9hp82xaz",
+                    "type": "office",
+                    "name": "Digital Process Capital",
+                    "nameEn": "",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": true,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#4472C4",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": false,
+                      "size": 12,
+                      "align": "l"
+                    },
+                    "link": "#4472C4",
+                    "hl": true,
+                    "box": {
+                      "x": 703,
+                      "y": 726,
+                      "w": 328,
+                      "h": 64
+                    }
+                  }
+                ],
+                "style": {
+                  "fill": "#FBE5D6",
+                  "line": "#4472C4",
+                  "lw": 1.33,
+                  "text": "#FF0000",
+                  "bold": true,
+                  "size": 18,
+                  "align": "c"
+                },
+                "box": {
+                  "x": 672,
+                  "y": 478,
+                  "w": 364,
+                  "h": 84
+                },
+                "link": "#4472C4",
+                "hl": true
+              }
+            ],
+            "style": {
+              "fill": "#FFFFFF",
+              "line": "#000000",
+              "lw": 3,
+              "text": "#000000",
+              "bold": true,
+              "size": 18,
+              "align": "c",
+              "dash": "solid"
+            },
+            "link": "#000000",
+            "box": {
+              "x": 1666.8,
+              "y": 303.8,
+              "w": 430.3,
+              "h": 82.3
+            }
+          },
+          {
+            "id": "n_psp_7",
+            "type": "office",
+            "name": "Company Secretary",
+            "nameEn": "",
+            "code": "",
+            "title": "",
+            "head": "",
+            "hc": 0,
+            "staff": true,
+            "layout": "auto",
+            "note": "",
+            "children": [],
+            "style": {
+              "fill": "#FFFFFF",
+              "line": "#000000",
+              "lw": 2,
+              "text": "#000000",
+              "bold": true,
+              "size": 14,
+              "align": "l",
+              "dash": "solid"
+            },
+            "link": "#000000",
+            "box": {
+              "x": 2216.4,
+              "y": 205.4,
+              "w": 273.3,
+              "h": 59.9
+            }
+          }
+        ],
+        "style": {
+          "fill": "#FFFFFF",
+          "line": "#000000",
+          "lw": 3,
+          "text": "#000000",
+          "bold": true,
+          "size": 18,
+          "align": "c",
+          "dash": "solid"
+        },
+        "box": {
+          "x": 1666.8,
+          "y": 194.6,
+          "w": 429.3,
           "h": 82
         }
       },
