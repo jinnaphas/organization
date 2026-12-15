@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-11T05:29:51.091Z",
+  "updatedAt": "2026-12-15T07:29:17.420Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -41961,6 +41961,1217 @@
         }
       },
       "layout": "auto"
+    },
+    {
+      "id": "v_bm8er7qgw6",
+      "companyCode": "PCC",
+      "versionNo": 3,
+      "name": "ร่างโครงสร้างองค์กร พ.ศ. 2570",
+      "status": "draft",
+      "model": "industrial",
+      "effectiveDate": null,
+      "endDate": null,
+      "plannedDate": "",
+      "note": "",
+      "approvalRef": "",
+      "basedOn": "v_ho4dahlm91",
+      "createdAt": "2026-12-15T07:28:05.382Z",
+      "createdBy": "@jinnaphas",
+      "updatedAt": "2026-12-15T07:28:53.555Z",
+      "updatedBy": "@jinnaphas",
+      "doc": {
+        "title": "โครงสร้างองค์กรบริษัทพรีไซซคอร์ปอเรชั่น จำกัด (มหาชน) (2570)\nORGANIZATION PRECISE CORPORATION PCL (2027)",
+        "titleColor": "#FF0000",
+        "titleSize": 36,
+        "legendSize": null,
+        "footerSize": 16,
+        "frameBoxes": {
+          "title": {
+            "x": 24,
+            "y": 24,
+            "w": 2791.2,
+            "h": 165.5
+          },
+          "legend": null,
+          "footer": [
+            {
+              "x": 511.5,
+              "y": 2006.4,
+              "w": 738.5,
+              "h": 136.7
+            },
+            {
+              "x": 1253.2,
+              "y": 2007.7,
+              "w": 670.8,
+              "h": 135.4
+            },
+            {
+              "x": 1928.4,
+              "y": 2007.7,
+              "w": 503.6,
+              "h": 135.4
+            }
+          ]
+        },
+        "footer": [
+          [
+            "PRECISE CORPORATION ORGANIZATION"
+          ],
+          [
+            "REVISIONS of Year : No.0"
+          ],
+          [
+            "DATE: Jan 1, 2027"
+          ]
+        ],
+        "legend": ""
+      },
+      "root": {
+        "id": "n_pcc_2",
+        "type": "board",
+        "name": "คณะกรรมการบริษัท",
+        "nameEn": "Board of Director",
+        "code": "BOD",
+        "title": "",
+        "head": "",
+        "hc": 0,
+        "staff": false,
+        "layout": "auto",
+        "note": "",
+        "children": [
+          {
+            "id": "n_pcc_5",
+            "type": "committee",
+            "name": "คณะกรรมการตรวจสอบ",
+            "nameEn": "Audit Committee",
+            "code": "",
+            "title": "",
+            "head": "",
+            "hc": 0,
+            "staff": true,
+            "layout": "auto",
+            "note": "",
+            "children": [
+              {
+                "id": "n_pcc_6",
+                "type": "department",
+                "name": "หน่วยงานตรวจสอบภายใน",
+                "nameEn": "Internal Audit",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "สายรายงานเส้นประถึง กรรมการผู้จัดการใหญ่ และ ประธานเจ้าหน้าที่บริหารฝ่ายปฏิบัติการกลุ่มบริษัท",
+                "children": [],
+                "style": {
+                  "fill": "#DAE3F3",
+                  "line": "#000000",
+                  "lw": 1.33,
+                  "text": "#000000",
+                  "bold": false,
+                  "size": 14,
+                  "align": "c"
+                },
+                "link": "#000000",
+                "box": {
+                  "x": 176,
+                  "y": 588,
+                  "w": 263.9,
+                  "h": 93.1
+                }
+              }
+            ],
+            "style": {
+              "fill": "#002060",
+              "line": "#4472C4",
+              "lw": 1.33,
+              "text": "#FFFFFF",
+              "bold": true,
+              "size": 16,
+              "align": "c"
+            },
+            "link": "#000000",
+            "box": {
+              "x": 150.6,
+              "y": 427.5,
+              "w": 313.1,
+              "h": 117.5
+            }
+          },
+          {
+            "id": "n_pcc_12",
+            "type": "committee",
+            "name": "คณะกรรมการสรรหาและพิจารณาค่าตอบแทน",
+            "nameEn": "Nomination and Remuneration Committee",
+            "code": "",
+            "title": "",
+            "head": "",
+            "hc": 0,
+            "staff": true,
+            "layout": "auto",
+            "note": "",
+            "children": [],
+            "style": {
+              "fill": "#002060",
+              "line": "#4472C4",
+              "lw": 1.33,
+              "text": "#FFFFFF",
+              "bold": true,
+              "size": 16,
+              "align": "c"
+            },
+            "link": "#000000",
+            "box": {
+              "x": 540.6,
+              "y": 426.9,
+              "w": 476.4,
+              "h": 117.5
+            }
+          },
+          {
+            "id": "n_pcc_23",
+            "type": "executive",
+            "name": "กรรมการผู้จัดการใหญ่ และ ประธานเจ้าหน้าที่บริหารฝ่ายปฏิบัติการกลุ่มบริษัท",
+            "nameEn": "President & Group Chief Operating Officer",
+            "code": "",
+            "title": "",
+            "head": "",
+            "hc": 0,
+            "staff": false,
+            "layout": "auto",
+            "note": "",
+            "children": [
+              {
+                "id": "n_pcc_25",
+                "type": "office",
+                "name": "สำนักงานบริหารทุนทางการเงิน",
+                "nameEn": "Financial Capital",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [
+                  {
+                    "id": "n_pcc_60",
+                    "type": "department",
+                    "name": "หน่วยงานบัญชีงบการเงินรวม",
+                    "nameEn": "Consolidated Financial Statement",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 109.9,
+                      "y": 1041.2,
+                      "w": 462.8,
+                      "h": 75.4
+                    }
+                  },
+                  {
+                    "id": "n_pcc_4",
+                    "type": "department",
+                    "name": "หน่วยงานบริหารบัญชี",
+                    "nameEn": "Accounting Management",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_pcc_30",
+                        "type": "department",
+                        "name": "หน่วยงานบัญชีงบเฉพาะกิจการ",
+                        "nameEn": "Operation & Seperated Financial Statement",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "link": "#000000",
+                        "box": {
+                          "x": 183.6,
+                          "y": 1225.8,
+                          "w": 387.2,
+                          "h": 67.3
+                        }
+                      },
+                      {
+                        "id": "n_pcc_31",
+                        "type": "department",
+                        "name": "หน่วยงานวิเคระห์และรายงานงบการเงินรวม",
+                        "nameEn": "Analytical & Reporting Financial Statement",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "link": "#000000",
+                        "box": {
+                          "x": 183.6,
+                          "y": 1313.7,
+                          "w": 387.2,
+                          "h": 66.9
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 108.7,
+                      "y": 1136.7,
+                      "w": 462.6,
+                      "h": 71.1
+                    }
+                  },
+                  {
+                    "id": "n_pcc_32",
+                    "type": "department",
+                    "name": "หน่วยงานบริหารการเงิน",
+                    "nameEn": "Financial Management",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_pcc_33",
+                        "type": "department",
+                        "name": "หน่วยงานบริหารการเงินเฉพาะกิจการ",
+                        "nameEn": "Corporate Financial Management",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "link": "#000000",
+                        "box": {
+                          "x": 184.1,
+                          "y": 1497.8,
+                          "w": 387.2,
+                          "h": 67.8
+                        }
+                      },
+                      {
+                        "id": "n_pcc_34",
+                        "type": "department",
+                        "name": "หน่วยงานบริหารการเงินรวม",
+                        "nameEn": "Group Financial Management",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "link": "#000000",
+                        "box": {
+                          "x": 184.1,
+                          "y": 1576,
+                          "w": 387.2,
+                          "h": 67.8
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 108.7,
+                      "y": 1397.7,
+                      "w": 462.6,
+                      "h": 85.7
+                    }
+                  }
+                ],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#000000",
+                  "lw": 3,
+                  "text": "#000000",
+                  "bold": true,
+                  "size": 18,
+                  "align": "c"
+                },
+                "link": "#000000",
+                "box": {
+                  "x": 49.8,
+                  "y": 892,
+                  "w": 522.2,
+                  "h": 137.3
+                }
+              },
+              {
+                "id": "n_pcc_26",
+                "type": "office",
+                "name": "สำนักงานพัฒนาทุนทางปัญญา",
+                "nameEn": "Intellectual Capital Development",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [
+                  {
+                    "id": "n_pcc_37",
+                    "type": "department",
+                    "name": "หน่วยงานกลยุทย์ การพัฒนาธรุกิจ การพัฒนาโมเดลธุรกิจและการวิเคราะห์ธุรกิจ",
+                    "nameEn": "Strategy, Business Development, Business Model and Business Analysis",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 712.8,
+                      "y": 1038.5,
+                      "w": 477.7,
+                      "h": 117.7
+                    }
+                  },
+                  {
+                    "id": "n_pcc_55",
+                    "type": "department",
+                    "name": "หน่วยงานการยกระดับการพัฒนาทุนมนุษย์",
+                    "nameEn": "Augmented Human Capital Development",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 710.1,
+                      "y": 1172.8,
+                      "w": 476,
+                      "h": 72.2
+                    }
+                  },
+                  {
+                    "id": "n_pcc_36",
+                    "type": "department",
+                    "name": "หน่วยงานทุนกระบวนการดิจิทัล",
+                    "nameEn": "Digital Process Capital",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 710,
+                      "y": 1265.1,
+                      "w": 474.4,
+                      "h": 85.1
+                    }
+                  },
+                  {
+                    "id": "n_pcc_83",
+                    "type": "department",
+                    "name": "หน่วยงานการพัฒนาองค์กรดิจิทัลและทุนสารสนเทศ",
+                    "nameEn": "Agentic Organization Development & Information Capital",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "box": {
+                      "x": 708.4,
+                      "y": 1365.9,
+                      "w": 474.4,
+                      "h": 101.9
+                    }
+                  },
+                  {
+                    "id": "n_pcc_58",
+                    "type": "department",
+                    "name": "หน่วยงานพัฒนาทุนลูกค้า",
+                    "nameEn": "Customer Capital Development",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "box": {
+                      "x": 711.2,
+                      "y": 1493.8,
+                      "w": 475.2,
+                      "h": 73.1
+                    }
+                  },
+                  {
+                    "id": "n_pcc_59",
+                    "type": "department",
+                    "name": "หน่วยงานทุนระบบนิเวศและความสัมพันธ์",
+                    "nameEn": "Platform Ecosystem and Relationship Capital",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 710.1,
+                      "y": 1587.3,
+                      "w": 476.6,
+                      "h": 69.5
+                    }
+                  }
+                ],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#000000",
+                  "lw": 3,
+                  "text": "#000000",
+                  "bold": true,
+                  "size": 18,
+                  "align": "c"
+                },
+                "box": {
+                  "x": 598.2,
+                  "y": 891.7,
+                  "w": 600.5,
+                  "h": 137.3
+                }
+              },
+              {
+                "id": "n_pcc_27",
+                "type": "office",
+                "name": "สำนักงานพัฒนาการเติบโตแบบยั่งยืนขององค์กร",
+                "nameEn": "Governance & Sustainable Development",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [
+                  {
+                    "id": "n_pcc_38",
+                    "type": "office",
+                    "name": "หน่วยงานกำกับดูแลกิจการ",
+                    "nameEn": "Governance Management : Platform Owner",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_2gi8nbm9ru",
+                        "type": "section",
+                        "name": "หน่วยงานกำกับดูแล",
+                        "nameEn": "Compliance",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 1376.2,
+                          "y": 1152.5,
+                          "w": 363.2,
+                          "h": 55.5
+                        }
+                      },
+                      {
+                        "id": "n_a3sy2toshq",
+                        "type": "section",
+                        "name": "หน่วยงานบริหารความเสี่ยงองค์กร",
+                        "nameEn": "Enterprise Risk Management",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 1376.2,
+                          "y": 1220,
+                          "w": 363.2,
+                          "h": 55.5
+                        }
+                      },
+                      {
+                        "id": "n_i9b2sjqvp3",
+                        "type": "section",
+                        "name": "หน่วยงานบริหารกฎหมาย",
+                        "nameEn": "Legal Management",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 1376.2,
+                          "y": 1287.5,
+                          "w": 363.2,
+                          "h": 55.5
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "box": {
+                      "x": 1324,
+                      "y": 1057.2,
+                      "w": 415.4000000000001,
+                      "h": 67.3
+                    }
+                  },
+                  {
+                    "id": "n_pcc_39",
+                    "type": "department",
+                    "name": "หน่วยงานพัฒนาการเติบโตแบบยั่งยืน",
+                    "nameEn": "Sustainable Development",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "box": {
+                      "x": 1348,
+                      "y": 1374,
+                      "w": 387.2,
+                      "h": 69.79999999999995
+                    }
+                  }
+                ],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#000000",
+                  "lw": 3,
+                  "text": "#000000",
+                  "bold": true,
+                  "size": 18,
+                  "align": "c"
+                },
+                "link": "#000000",
+                "box": {
+                  "x": 1245,
+                  "y": 891.7,
+                  "w": 495,
+                  "h": 137.3
+                }
+              },
+              {
+                "id": "n_pcc_72",
+                "type": "office",
+                "name": "หน่วยงานเลขานุการบริษัท",
+                "nameEn": "Company Secretary Office",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": true,
+                "layout": "auto",
+                "note": "สายรายงานเส้นประถึง คณะกรรมการบริษัท และคณะกรรมการชุดย่อยทั้ง 5 คณะ",
+                "children": [],
+                "hl": true,
+                "style": {
+                  "fill": "#FFF2CC",
+                  "line": "#000000",
+                  "lw": 1.33,
+                  "text": "#FF0000",
+                  "bold": true,
+                  "size": 16,
+                  "align": "c"
+                },
+                "link": "#000000",
+                "box": {
+                  "x": 1691.4,
+                  "y": 621.5,
+                  "w": 394.3,
+                  "h": 79.7
+                }
+              },
+              {
+                "id": "n_pcc_28",
+                "type": "office",
+                "name": "สำนักงานบริหารการลงทุนของกลุ่มบริษัท",
+                "nameEn": "Corporate Investment Management",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [
+                  {
+                    "id": "n_pcc_56",
+                    "type": "department",
+                    "name": "หน่วยงานการลงทุนและการพัฒนาธุรกิจ",
+                    "nameEn": "Investment & Business Development",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 1876,
+                      "y": 1041.1,
+                      "w": 392,
+                      "h": 68.5
+                    }
+                  },
+                  {
+                    "id": "n_pcc_42",
+                    "type": "department",
+                    "name": "หน่วยงานนักลงทุนสัมพันธ์",
+                    "nameEn": "Investor Relations",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 1875.5,
+                      "y": 1128.4,
+                      "w": 392.5,
+                      "h": 67.5
+                    }
+                  },
+                  {
+                    "id": "n_pcc_35",
+                    "type": "department",
+                    "name": "หน่วยงานบริหารรายได้สินทรัพย์",
+                    "nameEn": "Physical Capital Revenue Management",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_pcc_40",
+                        "type": "department",
+                        "name": "หน่วยงานบริหารการจัดหา และพัฒนาสินทรัพย์",
+                        "nameEn": "Acquire, Construct and Manage Assets & Utilize Tangible Asset Development",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 1871,
+                          "y": 1301.5,
+                          "w": 397,
+                          "h": 87.5
+                        }
+                      },
+                      {
+                        "id": "n_pcc_41",
+                        "type": "department",
+                        "name": "หน่วยงานจัดซื้อและบริหารจัดการอาคารสถานที่",
+                        "nameEn": "Vendor and Facility Management",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "link": "#000000",
+                        "box": {
+                          "x": 1872.7,
+                          "y": 1400.1,
+                          "w": 395.29999999999995,
+                          "h": 78.5
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FBE5D6",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#FF0000",
+                      "bold": true,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 1834.4,
+                      "y": 1213.4,
+                      "w": 433.5999999999999,
+                      "h": 71.1
+                    },
+                    "hl": true
+                  }
+                ],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#000000",
+                  "lw": 3,
+                  "text": "#000000",
+                  "bold": true,
+                  "size": 18,
+                  "align": "c"
+                },
+                "link": "#000000",
+                "box": {
+                  "x": 1773.6,
+                  "y": 891.5,
+                  "w": 492.4,
+                  "h": 137.3
+                }
+              },
+              {
+                "id": "n_pcc_81",
+                "type": "office",
+                "name": "ศูนย์การพัฒนาเทคโนโลยีกลุ่มบริษัท",
+                "nameEn": "Center of Excellence (CoE) STEM",
+                "code": "",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#000000",
+                  "lw": 1.33,
+                  "text": "#000000",
+                  "bold": true,
+                  "size": 16,
+                  "align": "c"
+                },
+                "box": {
+                  "x": 2332,
+                  "y": 1004,
+                  "w": 492,
+                  "h": 81.7
+                }
+              },
+              {
+                "id": "n_pcc_57",
+                "type": "office",
+                "name": "หน่วยงานการบริหารงานโครงการ",
+                "nameEn": "Project Management Office (PMO)",
+                "code": "PMO",
+                "title": "",
+                "head": "",
+                "hc": 0,
+                "staff": false,
+                "layout": "auto",
+                "note": "",
+                "children": [],
+                "style": {
+                  "fill": "#FFFFFF",
+                  "line": "#000000",
+                  "lw": 3,
+                  "text": "#000000",
+                  "bold": true,
+                  "size": 18,
+                  "align": "l"
+                },
+                "link": "#000000",
+                "box": {
+                  "x": 2332,
+                  "y": 1100,
+                  "w": 496,
+                  "h": 86.2
+                }
+              }
+            ],
+            "hl": true,
+            "style": {
+              "fill": "#B4C7E7",
+              "line": "#000000",
+              "lw": 1.33,
+              "text": "#FF0000",
+              "bold": true,
+              "size": 16,
+              "align": "c"
+            },
+            "link": "#000000",
+            "box": {
+              "x": 970.5,
+              "y": 607.3,
+              "w": 642.9,
+              "h": 107.5
+            }
+          },
+          {
+            "id": "n_pcc_13",
+            "type": "committee",
+            "name": "คณะกรรมการบริหาร",
+            "nameEn": "Executive Committee",
+            "code": "",
+            "title": "",
+            "head": "",
+            "hc": 0,
+            "staff": true,
+            "layout": "auto",
+            "note": "",
+            "children": [],
+            "style": {
+              "fill": "#002060",
+              "line": "#4472C4",
+              "lw": 1.33,
+              "text": "#FFFFFF",
+              "bold": true,
+              "size": 16,
+              "align": "c"
+            },
+            "link": "#000000",
+            "box": {
+              "x": 1142.5,
+              "y": 426.9,
+              "w": 296.2,
+              "h": 117.5
+            }
+          },
+          {
+            "id": "n_pcc_14",
+            "type": "committee",
+            "name": "คณะกรรมการกำกับดูแลกิจการที่ดี และการพัฒนาอย่างยั่งยืน",
+            "nameEn": "Corporate Governance and Sustainability Committee",
+            "code": "",
+            "title": "",
+            "head": "",
+            "hc": 0,
+            "staff": true,
+            "layout": "auto",
+            "note": "",
+            "children": [],
+            "style": {
+              "fill": "#002060",
+              "line": "#4472C4",
+              "lw": 1.33,
+              "text": "#FFFFFF",
+              "bold": true,
+              "size": 16,
+              "align": "c"
+            },
+            "link": "#000000",
+            "box": {
+              "x": 1518.4,
+              "y": 428.1,
+              "w": 543,
+              "h": 117.5
+            }
+          },
+          {
+            "id": "n_pcc_15",
+            "type": "committee",
+            "name": "คณะกรรมการบริหารความเสี่ยง",
+            "nameEn": "Risk Management Committee",
+            "code": "",
+            "title": "",
+            "head": "",
+            "hc": 0,
+            "staff": true,
+            "layout": "auto",
+            "note": "",
+            "children": [],
+            "style": {
+              "fill": "#002060",
+              "line": "#4472C4",
+              "lw": 1.33,
+              "text": "#FFFFFF",
+              "bold": true,
+              "size": 16,
+              "align": "c"
+            },
+            "link": "#000000",
+            "box": {
+              "x": 2099.9,
+              "y": 428.1,
+              "w": 391,
+              "h": 117.5
+            }
+          }
+        ],
+        "style": {
+          "fill": "#E2F0D9",
+          "line": "#000000",
+          "lw": 3,
+          "text": "#000000",
+          "bold": true,
+          "size": 24,
+          "align": "c",
+          "dash": "solid"
+        },
+        "box": {
+          "x": 1065.8,
+          "y": 224.5,
+          "w": 454.9,
+          "h": 91.4
+        }
+      },
+      "layout": "free"
     }
   ],
   "sample": false
