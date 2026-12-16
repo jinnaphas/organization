@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-15T07:29:17.420Z",
+  "updatedAt": "2026-12-16T07:49:31.376Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -41977,7 +41977,7 @@
       "basedOn": "v_ho4dahlm91",
       "createdAt": "2026-12-15T07:28:05.382Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-15T07:28:53.555Z",
+      "updatedAt": "2026-12-16T07:49:29.372Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "โครงสร้างองค์กรบริษัทพรีไซซคอร์ปอเรชั่น จำกัด (มหาชน) (2570)\nORGANIZATION PRECISE CORPORATION PCL (2027)",
@@ -42350,6 +42350,37 @@
                           "w": 387.2,
                           "h": 67.8
                         }
+                      },
+                      {
+                        "id": "n_c2a0o7x7m4",
+                        "type": "department",
+                        "name": "Source of Fund Management , Cost of Fund",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FBE5D6",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#FF0000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "link": "#000000",
+                        "box": {
+                          "x": 184.1,
+                          "y": 1655.8,
+                          "w": 387.2,
+                          "h": 67.8
+                        },
+                        "hl": true
                       }
                     ],
                     "style": {
@@ -42494,7 +42525,7 @@
                     "id": "n_pcc_83",
                     "type": "department",
                     "name": "หน่วยงานการพัฒนาองค์กรดิจิทัลและทุนสารสนเทศ",
-                    "nameEn": "Agentic Organization Development & Information Capital",
+                    "nameEn": "Platform & Ecosystem Capitalism and Information Capital",
                     "code": "",
                     "title": "",
                     "head": "",
@@ -42504,10 +42535,10 @@
                     "note": "",
                     "children": [],
                     "style": {
-                      "fill": "#FFFFFF",
+                      "fill": "#FBE5D6",
                       "line": "#000000",
                       "lw": 1.33,
-                      "text": "#000000",
+                      "text": "#FF0000",
                       "bold": true,
                       "size": 14,
                       "align": "l"
@@ -42517,7 +42548,8 @@
                       "y": 1365.9,
                       "w": 474.4,
                       "h": 101.9
-                    }
+                    },
+                    "hl": true
                   },
                   {
                     "id": "n_pcc_58",
