@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-21T08:17:06.337Z",
+  "updatedAt": "2026-12-21T08:47:14.524Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -41977,7 +41977,7 @@
       "basedOn": "v_ho4dahlm91",
       "createdAt": "2026-12-15T07:28:05.382Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-21T08:16:30.156Z",
+      "updatedAt": "2026-12-21T08:46:45.047Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "โครงสร้างองค์กรบริษัทพรีไซซคอร์ปอเรชั่น จำกัด (มหาชน) (2570)\nORGANIZATION PRECISE CORPORATION PCL (2027)",
@@ -42954,7 +42954,7 @@
                         "id": "n_zxyvt4q1px",
                         "type": "section",
                         "name": "",
-                        "nameEn": "Acquisition",
+                        "nameEn": "Acquisition Investment",
                         "code": "",
                         "title": "",
                         "head": "",
