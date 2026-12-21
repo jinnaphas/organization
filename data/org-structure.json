@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-16T07:49:31.376Z",
+  "updatedAt": "2026-12-21T08:08:28.987Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -41977,7 +41977,7 @@
       "basedOn": "v_ho4dahlm91",
       "createdAt": "2026-12-15T07:28:05.382Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-16T07:49:29.372Z",
+      "updatedAt": "2026-12-21T08:08:25.497Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "โครงสร้างองค์กรบริษัทพรีไซซคอร์ปอเรชั่น จำกัด (มหาชน) (2570)\nORGANIZATION PRECISE CORPORATION PCL (2027)",
@@ -42158,40 +42158,10 @@
                 "note": "",
                 "children": [
                   {
-                    "id": "n_pcc_60",
-                    "type": "department",
-                    "name": "หน่วยงานบัญชีงบการเงินรวม",
-                    "nameEn": "Consolidated Financial Statement",
-                    "code": "",
-                    "title": "",
-                    "head": "",
-                    "hc": 0,
-                    "staff": false,
-                    "layout": "auto",
-                    "note": "",
-                    "children": [],
-                    "style": {
-                      "fill": "#FFFFFF",
-                      "line": "#000000",
-                      "lw": 1.33,
-                      "text": "#000000",
-                      "bold": true,
-                      "size": 16,
-                      "align": "l"
-                    },
-                    "link": "#000000",
-                    "box": {
-                      "x": 109.9,
-                      "y": 1041.2,
-                      "w": 462.8,
-                      "h": 75.4
-                    }
-                  },
-                  {
                     "id": "n_pcc_4",
                     "type": "department",
-                    "name": "หน่วยงานบริหารบัญชี",
-                    "nameEn": "Accounting Management",
+                    "name": "",
+                    "nameEn": "Group Treasury",
                     "code": "",
                     "title": "",
                     "head": "",
@@ -42203,8 +42173,8 @@
                       {
                         "id": "n_pcc_30",
                         "type": "department",
-                        "name": "หน่วยงานบัญชีงบเฉพาะกิจการ",
-                        "nameEn": "Operation & Seperated Financial Statement",
+                        "name": "",
+                        "nameEn": "Funding & Liquidity",
                         "code": "",
                         "title": "",
                         "head": "",
@@ -42233,8 +42203,8 @@
                       {
                         "id": "n_pcc_31",
                         "type": "department",
-                        "name": "หน่วยงานวิเคระห์และรายงานงบการเงินรวม",
-                        "nameEn": "Analytical & Reporting Financial Statement",
+                        "name": "",
+                        "nameEn": "Payment Control",
                         "code": "",
                         "title": "",
                         "head": "",
@@ -42281,8 +42251,8 @@
                   {
                     "id": "n_pcc_32",
                     "type": "department",
-                    "name": "หน่วยงานบริหารการเงิน",
-                    "nameEn": "Financial Management",
+                    "name": "",
+                    "nameEn": "Group Financial Planning & Analysis",
                     "code": "",
                     "title": "",
                     "head": "",
@@ -42294,8 +42264,8 @@
                       {
                         "id": "n_pcc_33",
                         "type": "department",
-                        "name": "หน่วยงานบริหารการเงินเฉพาะกิจการ",
-                        "nameEn": "Corporate Financial Management",
+                        "name": "",
+                        "nameEn": "Planning & Insight",
                         "code": "",
                         "title": "",
                         "head": "",
@@ -42315,8 +42285,8 @@
                         },
                         "link": "#000000",
                         "box": {
-                          "x": 184.1,
-                          "y": 1497.8,
+                          "x": 183.39999999999998,
+                          "y": 1504.1,
                           "w": 387.2,
                           "h": 67.8
                         }
@@ -42324,8 +42294,8 @@
                       {
                         "id": "n_pcc_34",
                         "type": "department",
-                        "name": "หน่วยงานบริหารการเงินรวม",
-                        "nameEn": "Group Financial Management",
+                        "name": "",
+                        "nameEn": "Business Partner",
                         "code": "",
                         "title": "",
                         "head": "",
@@ -42345,42 +42315,11 @@
                         },
                         "link": "#000000",
                         "box": {
-                          "x": 184.1,
-                          "y": 1576,
+                          "x": 183.39999999999998,
+                          "y": 1582.3,
                           "w": 387.2,
                           "h": 67.8
                         }
-                      },
-                      {
-                        "id": "n_c2a0o7x7m4",
-                        "type": "department",
-                        "name": "Source of Fund Management , Cost of Fund",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FBE5D6",
-                          "line": "#000000",
-                          "lw": 1.33,
-                          "text": "#FF0000",
-                          "bold": true,
-                          "size": 14,
-                          "align": "l"
-                        },
-                        "link": "#000000",
-                        "box": {
-                          "x": 184.1,
-                          "y": 1655.8,
-                          "w": 387.2,
-                          "h": 67.8
-                        },
-                        "hl": true
                       }
                     ],
                     "style": {
@@ -42394,8 +42333,97 @@
                     },
                     "link": "#000000",
                     "box": {
-                      "x": 108.7,
-                      "y": 1397.7,
+                      "x": 108,
+                      "y": 1404,
+                      "w": 462.6,
+                      "h": 85.7
+                    }
+                  },
+                  {
+                    "id": "n_rxq5gxh3rh",
+                    "type": "department",
+                    "name": "",
+                    "nameEn": "Group Accounting & Tax",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [
+                      {
+                        "id": "n_le5s7r8kud",
+                        "type": "section",
+                        "name": "หน่วยงานใหม่",
+                        "nameEn": "Reporting & Tax",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 172,
+                          "y": 1801.7,
+                          "w": 394.6,
+                          "h": 74.29999999999995
+                        }
+                      },
+                      {
+                        "id": "n_dbe7ea9no2",
+                        "type": "section",
+                        "name": "หน่วยงานใหม่",
+                        "nameEn": "AI Finance Operation",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 172,
+                          "y": 1888,
+                          "w": 394.6,
+                          "h": 74.29999999999995
+                        }
+                      }
+                    ],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 16,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 104,
+                      "y": 1688,
                       "w": 462.6,
                       "h": 85.7
                     }
@@ -42851,8 +42879,8 @@
                   {
                     "id": "n_pcc_56",
                     "type": "department",
-                    "name": "หน่วยงานการลงทุนและการพัฒนาธุรกิจ",
-                    "nameEn": "Investment & Business Development",
+                    "name": "",
+                    "nameEn": "Investment & Acquisition",
                     "code": "",
                     "title": "",
                     "head": "",
@@ -42860,7 +42888,95 @@
                     "staff": false,
                     "layout": "auto",
                     "note": "",
-                    "children": [],
+                    "children": [
+                      {
+                        "id": "n_koagfympi0",
+                        "type": "office",
+                        "name": "",
+                        "nameEn": "Strategic Investment",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": true,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 1896,
+                          "y": 1144.5,
+                          "w": 368,
+                          "h": 68.5
+                        }
+                      },
+                      {
+                        "id": "n_wykdp3obcb",
+                        "type": "section",
+                        "name": "",
+                        "nameEn": "Subsidiary Investment",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 1896,
+                          "y": 1225,
+                          "w": 368,
+                          "h": 68.5
+                        }
+                      },
+                      {
+                        "id": "n_zxyvt4q1px",
+                        "type": "section",
+                        "name": "",
+                        "nameEn": "Acquisition",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": false,
+                          "size": 12,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 1896,
+                          "y": 1305.5,
+                          "w": 368,
+                          "h": 68.5
+                        }
+                      }
+                    ],
                     "style": {
                       "fill": "#FFFFFF",
                       "line": "#000000",
@@ -42872,40 +42988,10 @@
                     },
                     "link": "#000000",
                     "box": {
-                      "x": 1876,
-                      "y": 1041.1,
-                      "w": 392,
+                      "x": 1820,
+                      "y": 1048,
+                      "w": 444,
                       "h": 68.5
-                    }
-                  },
-                  {
-                    "id": "n_pcc_42",
-                    "type": "department",
-                    "name": "หน่วยงานนักลงทุนสัมพันธ์",
-                    "nameEn": "Investor Relations",
-                    "code": "",
-                    "title": "",
-                    "head": "",
-                    "hc": 0,
-                    "staff": false,
-                    "layout": "auto",
-                    "note": "",
-                    "children": [],
-                    "style": {
-                      "fill": "#FFFFFF",
-                      "line": "#000000",
-                      "lw": 1.33,
-                      "text": "#000000",
-                      "bold": true,
-                      "size": 14,
-                      "align": "l"
-                    },
-                    "link": "#000000",
-                    "box": {
-                      "x": 1875.5,
-                      "y": 1128.4,
-                      "w": 392.5,
-                      "h": 67.5
                     }
                   },
                   {
@@ -42944,8 +43030,8 @@
                           "align": "l"
                         },
                         "box": {
-                          "x": 1871,
-                          "y": 1301.5,
+                          "x": 1858.3,
+                          "y": 1737.4,
                           "w": 397,
                           "h": 87.5
                         }
@@ -42974,8 +43060,38 @@
                         },
                         "link": "#000000",
                         "box": {
-                          "x": 1872.7,
-                          "y": 1400.1,
+                          "x": 1860,
+                          "y": 1924,
+                          "w": 395.29999999999995,
+                          "h": 78.5
+                        }
+                      },
+                      {
+                        "id": "n_szv56bk6zc",
+                        "type": "department",
+                        "name": "แผนกใหม่",
+                        "nameEn": "Leasing & Property Revenue",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#FFFFFF",
+                          "line": "#000000",
+                          "lw": 1.33,
+                          "text": "#000000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "link": "#000000",
+                        "box": {
+                          "x": 1866.3,
+                          "y": 1603.9,
                           "w": 395.29999999999995,
                           "h": 78.5
                         }
@@ -42992,12 +43108,42 @@
                     },
                     "link": "#000000",
                     "box": {
-                      "x": 1834.4,
-                      "y": 1213.4,
+                      "x": 1828,
+                      "y": 1516,
                       "w": 433.5999999999999,
                       "h": 71.1
                     },
                     "hl": true
+                  },
+                  {
+                    "id": "n_sddmo7see0",
+                    "type": "section",
+                    "name": "หน่วยงานนักลงทุนสัมพันธ์",
+                    "nameEn": "Investor Relationship",
+                    "code": "",
+                    "title": "",
+                    "head": "",
+                    "hc": 0,
+                    "staff": false,
+                    "layout": "auto",
+                    "note": "",
+                    "children": [],
+                    "style": {
+                      "fill": "#FFFFFF",
+                      "line": "#000000",
+                      "lw": 1.33,
+                      "text": "#000000",
+                      "bold": true,
+                      "size": 14,
+                      "align": "l"
+                    },
+                    "link": "#000000",
+                    "box": {
+                      "x": 1832,
+                      "y": 1428,
+                      "w": 433.5999999999999,
+                      "h": 71.1
+                    }
                   }
                 ],
                 "style": {
