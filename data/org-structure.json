@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-21T08:54:38.380Z",
+  "updatedAt": "2026-12-22T04:35:04.621Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -41977,7 +41977,7 @@
       "basedOn": "v_ho4dahlm91",
       "createdAt": "2026-12-15T07:28:05.382Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-21T08:54:32.613Z",
+      "updatedAt": "2026-12-22T04:35:01.614Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "โครงสร้างองค์กรบริษัทพรีไซซคอร์ปอเรชั่น จำกัด (มหาชน) (2570)\nORGANIZATION PRECISE CORPORATION PCL (2027)",
@@ -42372,7 +42372,7 @@
                           "line": "#000000",
                           "lw": 1.33,
                           "text": "#000000",
-                          "bold": false,
+                          "bold": true,
                           "size": 12,
                           "align": "l"
                         },
@@ -42401,7 +42401,7 @@
                           "line": "#000000",
                           "lw": 1.33,
                           "text": "#000000",
-                          "bold": false,
+                          "bold": true,
                           "size": 12,
                           "align": "l"
                         },
@@ -42476,10 +42476,10 @@
                     "note": "",
                     "children": [],
                     "style": {
-                      "fill": "#FFFFFF",
+                      "fill": "#FBE5D6",
                       "line": "#000000",
                       "lw": 1.33,
-                      "text": "#000000",
+                      "text": "#FF0000",
                       "bold": true,
                       "size": 14,
                       "align": "l"
@@ -42490,7 +42490,8 @@
                       "y": 1038.5,
                       "w": 477.7,
                       "h": 117.7
-                    }
+                    },
+                    "hl": true
                   },
                   {
                     "id": "n_pcc_55",
@@ -42906,10 +42907,10 @@
                         "note": "",
                         "children": [],
                         "style": {
-                          "fill": "#FFFFFF",
+                          "fill": "#FBE5D6",
                           "line": "#000000",
                           "lw": 1.33,
-                          "text": "#000000",
+                          "text": "#FF0000",
                           "bold": true,
                           "size": 14,
                           "align": "l"
@@ -42919,7 +42920,8 @@
                           "y": 1144.5,
                           "w": 368,
                           "h": 68.5
-                        }
+                        },
+                        "hl": true
                       },
                       {
                         "id": "n_wykdp3obcb",
@@ -42930,15 +42932,15 @@
                         "title": "",
                         "head": "",
                         "hc": 0,
-                        "staff": false,
+                        "staff": true,
                         "layout": "auto",
                         "note": "",
                         "children": [],
                         "style": {
-                          "fill": "#FFFFFF",
+                          "fill": "#FBE5D6",
                           "line": "#000000",
                           "lw": 1.33,
-                          "text": "#000000",
+                          "text": "#FF0000",
                           "bold": true,
                           "size": 14,
                           "align": "l"
@@ -42948,7 +42950,8 @@
                           "y": 1225,
                           "w": 368,
                           "h": 68.5
-                        }
+                        },
+                        "hl": true
                       },
                       {
                         "id": "n_zxyvt4q1px",
@@ -42964,10 +42967,10 @@
                         "note": "",
                         "children": [],
                         "style": {
-                          "fill": "#FFFFFF",
+                          "fill": "#FBE5D6",
                           "line": "#000000",
                           "lw": 1.33,
-                          "text": "#000000",
+                          "text": "#FF0000",
                           "bold": true,
                           "size": 14,
                           "align": "l"
@@ -42977,7 +42980,8 @@
                           "y": 1305.5,
                           "w": 368,
                           "h": 68.5
-                        }
+                        },
+                        "hl": true
                       }
                     ],
                     "style": {
@@ -43035,7 +43039,7 @@
                         },
                         "box": {
                           "x": 1868,
-                          "y": 1736,
+                          "y": 1699,
                           "w": 397,
                           "h": 87.5
                         }
@@ -43065,7 +43069,7 @@
                         "link": "#000000",
                         "box": {
                           "x": 1868,
-                          "y": 1844,
+                          "y": 1800,
                           "w": 395.29999999999995,
                           "h": 78.5
                         }
