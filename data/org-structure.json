@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-25T02:53:51.018Z",
+  "updatedAt": "2026-12-25T03:09:42.315Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -43375,7 +43375,7 @@
       "basedOn": "v_yfyu7n1z72",
       "createdAt": "2026-12-25T02:48:45.493Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-25T02:53:42.958Z",
+      "updatedAt": "2026-12-25T02:55:08.163Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2027",
@@ -44329,7 +44329,7 @@
                     "hc": 2,
                     "staff": false,
                     "layout": "auto",
-                    "note": "",
+                    "note": "บริหาร Demand อย่างต่อเนื่องจะต้องจำหลัก 2 ข้อให้ได้ Supply & Demand",
                     "children": [
                       {
                         "id": "n_pem_47",
