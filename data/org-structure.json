@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-25T03:47:24.997Z",
+  "updatedAt": "2026-12-25T06:00:28.408Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -46397,7 +46397,7 @@
       "basedOn": "v_uvqp16jnsx",
       "createdAt": "2026-12-25T03:24:29.686Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-25T03:45:24.628Z",
+      "updatedAt": "2026-12-25T03:59:36.662Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2027",
@@ -47238,7 +47238,7 @@
                   {
                     "id": "n_pem_61",
                     "type": "line",
-                    "name": "Instrument Transformer Business",
+                    "name": "Instrument Transformer Business (PEM102)",
                     "nameEn": "",
                     "code": "PEM102",
                     "title": "",
@@ -47370,10 +47370,10 @@
                       }
                     ],
                     "style": {
-                      "fill": "#FFE699",
+                      "fill": "#FBE5D6",
                       "line": "#70AD47",
                       "lw": 1.33,
-                      "text": "#0000FF",
+                      "text": "#FF0000",
                       "bold": true,
                       "size": 14,
                       "align": "l"
@@ -47384,7 +47384,8 @@
                       "y": 909.5,
                       "w": 388.4,
                       "h": 64.5
-                    }
+                    },
+                    "hl": true
                   },
                   {
                     "id": "n_pem_39",
@@ -48922,7 +48923,7 @@
                   {
                     "id": "n_ixhbe08qgg",
                     "type": "division",
-                    "name": "Omni RST Management",
+                    "name": "Omni RST Management (โม่ย)",
                     "nameEn": "",
                     "code": "",
                     "title": "",
@@ -48943,10 +48944,10 @@
                     },
                     "link": "#70AD47",
                     "box": {
-                      "x": 2828,
-                      "y": 536,
-                      "w": 345.8,
-                      "h": 42.4
+                      "x": 2836,
+                      "y": 530,
+                      "w": 352,
+                      "h": 56
                     },
                     "hl": true,
                     "wire": {
@@ -48959,14 +48960,14 @@
                         "t": 0.5000000000000011
                       },
                       "k": [
-                        2704
+                        2712
                       ]
                     }
                   },
                   {
                     "id": "n_jj7auubgt3",
                     "type": "division",
-                    "name": "TCS + Recurring RST Management",
+                    "name": "TCS + Recurring RST Management (บรรหาร)",
                     "nameEn": "",
                     "code": "",
                     "title": "",
@@ -48988,8 +48989,8 @@
                     "link": "#70AD47",
                     "box": {
                       "x": 2840,
-                      "y": 600,
-                      "w": 345.8,
+                      "y": 594,
+                      "w": 348,
                       "h": 50.39999999999998
                     },
                     "hl": true,
@@ -49010,7 +49011,7 @@
                   {
                     "id": "n_xqeieq9fzv",
                     "type": "division",
-                    "name": "Tendering RST Management",
+                    "name": "Tendering RST Management (เศกสรร)",
                     "nameEn": "",
                     "code": "",
                     "title": "",
@@ -49031,10 +49032,10 @@
                     },
                     "link": "#70AD47",
                     "box": {
-                      "x": 2804,
-                      "y": 476,
-                      "w": 352,
-                      "h": 42.4
+                      "x": 2832,
+                      "y": 464,
+                      "w": 356,
+                      "h": 56
                     },
                     "hl": true,
                     "wire": {
@@ -49047,7 +49048,7 @@
                         "t": 0.4999999999999997
                       },
                       "k": [
-                        2692
+                        2708
                       ]
                     }
                   },
