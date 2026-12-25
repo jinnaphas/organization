@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-25T07:12:59.600Z",
+  "updatedAt": "2026-12-25T07:14:46.399Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -46397,7 +46397,7 @@
       "basedOn": "v_pem_2026r3",
       "createdAt": "2026-12-25T06:23:35.414Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-25T07:12:12.404Z",
+      "updatedAt": "2026-12-25T07:14:37.918Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2026",
@@ -48713,7 +48713,7 @@
                     "name": "Omni RST Management",
                     "nameEn": "",
                     "code": "",
-                    "title": "KNC",
+                    "title": "KNC, CWP",
                     "head": "",
                     "hc": 0,
                     "staff": false,
