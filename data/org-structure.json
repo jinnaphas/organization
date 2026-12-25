@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-25T03:16:45.536Z",
+  "updatedAt": "2026-12-25T03:18:07.674Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -43375,7 +43375,7 @@
       "basedOn": "v_yfyu7n1z72",
       "createdAt": "2026-12-25T02:48:45.493Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-25T03:16:40.734Z",
+      "updatedAt": "2026-12-25T03:17:49.751Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2027",
@@ -44998,7 +44998,7 @@
                   {
                     "id": "n_ixhbe08qgg",
                     "type": "division",
-                    "name": "ACOO Omni",
+                    "name": "Omni",
                     "nameEn": "",
                     "code": "",
                     "title": "",
@@ -45023,6 +45023,19 @@
                       "y": 540,
                       "w": 345.8,
                       "h": 42.4
+                    },
+                    "wire": {
+                      "a": {
+                        "s": "l",
+                        "t": 0.5
+                      },
+                      "b": {
+                        "s": "r",
+                        "t": 0.4999999999999984
+                      },
+                      "k": [
+                        2104
+                      ]
                     }
                   },
                   {
@@ -45479,20 +45492,22 @@
                     },
                     "wire": {
                       "a": {
-                        "s": "b",
-                        "t": 0.4999999999999996
+                        "s": "l",
+                        "t": 0.5
                       },
                       "b": {
                         "s": "r",
                         "t": 0.5
                       },
-                      "k": []
+                      "k": [
+                        2102
+                      ]
                     }
                   },
                   {
                     "id": "n_xqeieq9fzv",
                     "type": "division",
-                    "name": "ACOO Tendering",
+                    "name": "Tendering RST Management",
                     "nameEn": "",
                     "code": "",
                     "title": "",
@@ -46010,6 +46025,19 @@
                       "y": 480,
                       "w": 345.8,
                       "h": 42.4
+                    },
+                    "wire": {
+                      "a": {
+                        "s": "l",
+                        "t": 0.5
+                      },
+                      "b": {
+                        "s": "r",
+                        "t": 0.4999999999999997
+                      },
+                      "k": [
+                        2100
+                      ]
                     }
                   },
                   {
