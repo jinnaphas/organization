@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-25T03:18:07.674Z",
+  "updatedAt": "2026-12-25T03:18:55.754Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -43375,7 +43375,7 @@
       "basedOn": "v_yfyu7n1z72",
       "createdAt": "2026-12-25T02:48:45.493Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-25T03:17:49.751Z",
+      "updatedAt": "2026-12-25T03:18:42.643Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2027",
@@ -44998,7 +44998,7 @@
                   {
                     "id": "n_ixhbe08qgg",
                     "type": "division",
-                    "name": "Omni",
+                    "name": "Omni RST Management",
                     "nameEn": "",
                     "code": "",
                     "title": "",
@@ -45041,7 +45041,7 @@
                   {
                     "id": "n_jj7auubgt3",
                     "type": "division",
-                    "name": "ACOO TCS + Recurring",
+                    "name": "TCS + Recurring RST Management",
                     "nameEn": "",
                     "code": "",
                     "title": "",
