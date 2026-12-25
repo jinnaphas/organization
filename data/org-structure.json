@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-25T07:14:46.399Z",
+  "updatedAt": "2026-12-25T09:04:29.119Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -46397,7 +46397,7 @@
       "basedOn": "v_pem_2026r3",
       "createdAt": "2026-12-25T06:23:35.414Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-25T07:14:37.918Z",
+      "updatedAt": "2026-12-25T07:17:16.204Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2026",
