@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-25T03:18:55.754Z",
+  "updatedAt": "2026-12-25T03:19:12.146Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -43375,7 +43375,7 @@
       "basedOn": "v_yfyu7n1z72",
       "createdAt": "2026-12-25T02:48:45.493Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-25T03:18:42.643Z",
+      "updatedAt": "2026-12-25T03:19:09.742Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2027",
@@ -45009,10 +45009,10 @@
                     "note": "",
                     "children": [],
                     "style": {
-                      "fill": "#FFE699",
+                      "fill": "#FBE5D6",
                       "line": "#70AD47",
                       "lw": 1.33,
-                      "text": "#0000FF",
+                      "text": "#FF0000",
                       "bold": true,
                       "size": 14,
                       "align": "l"
@@ -45036,7 +45036,8 @@
                       "k": [
                         2104
                       ]
-                    }
+                    },
+                    "hl": true
                   },
                   {
                     "id": "n_jj7auubgt3",
@@ -45475,10 +45476,10 @@
                       }
                     ],
                     "style": {
-                      "fill": "#FFE699",
+                      "fill": "#FBE5D6",
                       "line": "#70AD47",
                       "lw": 1.33,
-                      "text": "#0000FF",
+                      "text": "#FF0000",
                       "bold": true,
                       "size": 14,
                       "align": "l"
@@ -45502,7 +45503,8 @@
                       "k": [
                         2102
                       ]
-                    }
+                    },
+                    "hl": true
                   },
                   {
                     "id": "n_xqeieq9fzv",
@@ -46011,10 +46013,10 @@
                       }
                     ],
                     "style": {
-                      "fill": "#FFE699",
+                      "fill": "#FBE5D6",
                       "line": "#70AD47",
                       "lw": 1.33,
-                      "text": "#0000FF",
+                      "text": "#FF0000",
                       "bold": true,
                       "size": 14,
                       "align": "l"
@@ -46038,7 +46040,8 @@
                       "k": [
                         2100
                       ]
-                    }
+                    },
+                    "hl": true
                   },
                   {
                     "id": "n_f11209g0ba",
