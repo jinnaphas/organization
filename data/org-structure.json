@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-25T03:09:42.315Z",
+  "updatedAt": "2026-12-25T03:16:45.536Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -43375,7 +43375,7 @@
       "basedOn": "v_yfyu7n1z72",
       "createdAt": "2026-12-25T02:48:45.493Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-25T02:55:08.163Z",
+      "updatedAt": "2026-12-25T03:16:40.734Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2027",
@@ -45019,8 +45019,8 @@
                     },
                     "link": "#70AD47",
                     "box": {
-                      "x": 2224,
-                      "y": 608,
+                      "x": 1712,
+                      "y": 540,
                       "w": 345.8,
                       "h": 42.4
                     }
@@ -45472,10 +45472,21 @@
                     },
                     "link": "#70AD47",
                     "box": {
-                      "x": 2676,
-                      "y": 608,
+                      "x": 1708,
+                      "y": 600,
                       "w": 345.8,
                       "h": 42.4
+                    },
+                    "wire": {
+                      "a": {
+                        "s": "b",
+                        "t": 0.4999999999999996
+                      },
+                      "b": {
+                        "s": "r",
+                        "t": 0.5
+                      },
+                      "k": []
                     }
                   },
                   {
@@ -45995,8 +46006,8 @@
                     },
                     "link": "#70AD47",
                     "box": {
-                      "x": 1796,
-                      "y": 604,
+                      "x": 1704,
+                      "y": 480,
                       "w": 345.8,
                       "h": 42.4
                     }
