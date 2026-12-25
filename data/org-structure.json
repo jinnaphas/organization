@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "org-structure-studio",
-  "updatedAt": "2026-12-25T06:49:30.136Z",
+  "updatedAt": "2026-12-25T07:10:01.298Z",
   "updatedBy": "@jinnaphas",
   "importedFrom": "Organization_Current_2026-2027.xlsx",
   "companies": [
@@ -46397,7 +46397,7 @@
       "basedOn": "v_pem_2026r3",
       "createdAt": "2026-12-25T06:23:35.414Z",
       "createdBy": "@jinnaphas",
-      "updatedAt": "2026-12-25T06:47:44.850Z",
+      "updatedAt": "2026-12-25T07:09:31.523Z",
       "updatedBy": "@jinnaphas",
       "doc": {
         "title": "PRECISE ELECTRIC MANUFACTURING CO., LTD. (PEM) 2026",
@@ -47384,149 +47384,28 @@
                     "staff": false,
                     "layout": "auto",
                     "note": "",
-                    "children": [
-                      {
-                        "id": "n_pem_24",
-                        "type": "section",
-                        "name": "Sale & Operation Plan and Proposal Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1717.3,
-                          "y": 680.2,
-                          "w": 323.3,
-                          "h": 41.3
-                        }
-                      },
-                      {
-                        "id": "n_pem_25",
-                        "type": "section",
-                        "name": "Warehouse and Material Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1716.6,
-                          "y": 739.9,
-                          "w": 323.3,
-                          "h": 39.8
-                        }
-                      },
-                      {
-                        "id": "n_pem_27",
-                        "type": "section",
-                        "name": "Production Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1715.7,
-                          "y": 795.7,
-                          "w": 323.3,
-                          "h": 41.6
-                        }
-                      },
-                      {
-                        "id": "n_pem_26",
-                        "type": "section",
-                        "name": "Engineering & Testing & Quality Assurance Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1716.1,
-                          "y": 847.7,
-                          "w": 323.3,
-                          "h": 41.9
-                        }
-                      }
-                    ],
+                    "children": [],
                     "style": {
-                      "fill": "#FFE699",
-                      "line": "#70AD47",
+                      "fill": "#DAE3F3",
+                      "line": "#fe0101",
                       "lw": 1.33,
-                      "text": "#0000FF",
+                      "text": "#fc0303",
                       "bold": true,
                       "size": 14,
                       "align": "l"
                     },
-                    "link": "#70AD47",
                     "box": {
                       "x": 1646.8,
                       "y": 604.3,
                       "w": 393.7,
                       "h": 62.6
-                    }
+                    },
+                    "link": "#fe0101"
                   },
                   {
                     "id": "n_pem_61",
                     "type": "line",
-                    "name": "SF6 free LBS & Switching Device Business (PEM102)",
+                    "name": "Distribution Transformer Business (PEM103)",
                     "nameEn": "",
                     "code": "PEM102",
                     "title": "",
@@ -47535,152 +47414,32 @@
                     "staff": false,
                     "layout": "auto",
                     "note": "",
-                    "children": [
-                      {
-                        "id": "n_pem_62",
-                        "type": "section",
-                        "name": "Sale & Operation Plan and Proposal Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1712.6,
-                          "y": 983,
-                          "w": 325.1,
-                          "h": 32.5
-                        }
-                      },
-                      {
-                        "id": "n_pem_63",
-                        "type": "section",
-                        "name": "Warehouse and Material Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1711.4,
-                          "y": 1029.8,
-                          "w": 325.7,
-                          "h": 30.9
-                        }
-                      },
-                      {
-                        "id": "n_pem_64",
-                        "type": "section",
-                        "name": "Production Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1713.7,
-                          "y": 1079.9,
-                          "w": 323.3,
-                          "h": 40.7
-                        }
-                      },
-                      {
-                        "id": "n_pem_65",
-                        "type": "section",
-                        "name": "Engineering & Testing & Quality Assurance Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1712.8,
-                          "y": 1130.7,
-                          "w": 323.3,
-                          "h": 40.2
-                        }
-                      }
-                    ],
+                    "children": [],
                     "style": {
-                      "fill": "#FFE699",
-                      "line": "#70AD47",
+                      "fill": "#DAE3F3",
+                      "line": "#fe0101",
                       "lw": 1.33,
-                      "text": "#0000FF",
+                      "text": "#ff0000",
                       "bold": true,
                       "size": 14,
                       "align": "l"
                     },
-                    "link": "#70AD47",
                     "box": {
-                      "x": 1649.8,
-                      "y": 909.5,
+                      "x": 1656,
+                      "y": 780,
                       "w": 388.4,
                       "h": 64.5
-                    }
+                    },
+                    "hl": true,
+                    "link": "#fe0101"
                   },
                   {
-                    "id": "n_pem_39",
-                    "type": "line",
-                    "name": "Distribution Transformer Business (PEM103)",
+                    "id": "n_yyq8i4y4zz",
+                    "type": "executive",
+                    "name": "ACOO1",
                     "nameEn": "",
-                    "code": "PEM103",
-                    "title": "",
+                    "code": "",
+                    "title": "ตาล",
                     "head": "",
                     "hc": 0,
                     "staff": false,
@@ -47688,11 +47447,11 @@
                     "note": "",
                     "children": [
                       {
-                        "id": "n_pem_40",
-                        "type": "section",
-                        "name": "Sale & Operation Plan and Proposal Section",
+                        "id": "n_pem_39",
+                        "type": "line",
+                        "name": "High Voltage Power Equipment Business (PEM104)",
                         "nameEn": "",
-                        "code": "",
+                        "code": "PEM103",
                         "title": "",
                         "head": "",
                         "hc": 0,
@@ -47701,126 +47460,36 @@
                         "note": "",
                         "children": [],
                         "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
+                          "fill": "#DAE3F3",
+                          "line": "#fc0303",
                           "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
+                          "text": "#f90101",
+                          "bold": true,
+                          "size": 14,
                           "align": "l"
                         },
-                        "link": "#70AD47",
                         "box": {
-                          "x": 1710.3,
-                          "y": 1261.1,
-                          "w": 322.7,
-                          "h": 39.2
-                        }
-                      },
-                      {
-                        "id": "n_pem_41",
-                        "type": "section",
-                        "name": "Warehouse and Material Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
+                          "x": 1652,
+                          "y": 984,
+                          "w": 386,
+                          "h": 55.9
                         },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1709.1,
-                          "y": 1311.9,
-                          "w": 323.3,
-                          "h": 33.7
-                        }
-                      },
-                      {
-                        "id": "n_pem_38",
-                        "type": "section",
-                        "name": "Production Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1708.4,
-                          "y": 1353.8,
-                          "w": 323.3,
-                          "h": 35.8
-                        }
-                      },
-                      {
-                        "id": "n_pem_42",
-                        "type": "section",
-                        "name": "Engineering & Testing & Quality Assurance Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 1708.4,
-                          "y": 1396.6,
-                          "w": 323.3,
-                          "h": 37.8
-                        }
+                        "link": "#fc0303"
                       }
                     ],
                     "style": {
                       "fill": "#FFE699",
                       "line": "#70AD47",
                       "lw": 1.33,
-                      "text": "#0000FF",
+                      "text": "#fc0303",
                       "bold": true,
                       "size": 14,
                       "align": "l"
                     },
                     "link": "#70AD47",
                     "box": {
-                      "x": 1647.7,
-                      "y": 1197.4,
+                      "x": 1652,
+                      "y": 904.1,
                       "w": 386,
                       "h": 55.9
                     }
@@ -47914,15 +47583,28 @@
                       "y": 1459.3,
                       "w": 337,
                       "h": 49.7
+                    },
+                    "wire": {
+                      "a": {
+                        "s": "l",
+                        "t": 0.33
+                      },
+                      "b": {
+                        "s": "l",
+                        "t": 0.5
+                      },
+                      "k": [
+                        1632
+                      ]
                     }
                   },
                   {
-                    "id": "n_pem_35",
-                    "type": "line",
-                    "name": "Switchgear & Switchboard and Digital Engineering Business (PEM104)",
+                    "id": "n_j10pyd1xqi",
+                    "type": "executive",
+                    "name": "ACOO 2",
                     "nameEn": "",
-                    "code": "PEM104",
-                    "title": "",
+                    "code": "",
+                    "title": "เอก",
                     "head": "",
                     "hc": 0,
                     "staff": false,
@@ -47930,11 +47612,11 @@
                     "note": "",
                     "children": [
                       {
-                        "id": "n_pem_103",
-                        "type": "section",
-                        "name": "Sale & Operation Plan Section",
+                        "id": "n_pem_35",
+                        "type": "line",
+                        "name": "Switchgear & Switchboard and Digital Engineering Business (PEM106)",
                         "nameEn": "",
-                        "code": "",
+                        "code": "PEM104",
                         "title": "",
                         "head": "",
                         "hc": 0,
@@ -47943,177 +47625,40 @@
                         "note": "",
                         "children": [],
                         "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
+                          "fill": "#DAE3F3",
+                          "line": "#f90101",
                           "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 11,
+                          "text": "#ff0000",
+                          "bold": true,
+                          "size": 14,
                           "align": "l"
                         },
-                        "link": "#70AD47",
                         "box": {
-                          "x": 2170.2,
-                          "y": 675.6,
-                          "w": 324.6,
-                          "h": 40.3
-                        }
-                      },
-                      {
-                        "id": "n_pem_138",
-                        "type": "section",
-                        "name": "Commercial & Technical Proposal Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 11,
-                          "align": "l"
+                          "x": 2164,
+                          "y": 772,
+                          "w": 370.9,
+                          "h": 63.2
                         },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2169.1,
-                          "y": 724.9,
-                          "w": 325.8,
-                          "h": 48.6
-                        }
-                      },
-                      {
-                        "id": "n_pem_104",
-                        "type": "section",
-                        "name": "Warehouse and Material Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 11,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2169.6,
-                          "y": 790.1,
-                          "w": 326,
-                          "h": 46.5
-                        }
-                      },
-                      {
-                        "id": "n_pem_112",
-                        "type": "section",
-                        "name": "Production Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 11,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2169.7,
-                          "y": 847.8,
-                          "w": 326.9,
-                          "h": 41.5
-                        }
-                      },
-                      {
-                        "id": "n_pem_111",
-                        "type": "section",
-                        "name": "Testing & Quality Assurance Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2171.8,
-                          "y": 901.9,
-                          "w": 326.7,
-                          "h": 36.7
-                        }
-                      },
-                      {
-                        "id": "n_pem_184",
-                        "type": "section",
-                        "name": "Project Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
                         "hl": true,
-                        "style": {
-                          "fill": "#FBE5D6",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#FF0000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2172.4,
-                          "y": 955.8,
-                          "w": 326.9,
-                          "h": 42.5
+                        "link": "#f90101",
+                        "wire": {
+                          "a": {
+                            "s": "l",
+                            "t": 0.5
+                          },
+                          "b": {
+                            "s": "l",
+                            "t": 0.5
+                          },
+                          "k": [
+                            2144
+                          ]
                         }
                       },
                       {
-                        "id": "n_pem_105",
-                        "type": "section",
-                        "name": "Installation, Commissioning, Maintenance and Services Section",
+                        "id": "n_lk46l62n4p",
+                        "type": "line",
+                        "name": "SF6 free LBS & Switching Device Business (PEM107)",
                         "nameEn": "",
                         "code": "",
                         "title": "",
@@ -48123,22 +47668,166 @@
                         "layout": "auto",
                         "note": "",
                         "children": [],
-                        "hl": true,
                         "style": {
-                          "fill": "#FBE5D6",
-                          "line": "#70AD47",
+                          "fill": "#DAE3F3",
+                          "line": "#fa0000",
                           "lw": 1.33,
-                          "text": "#FF0000",
-                          "bold": false,
-                          "size": 12,
+                          "text": "#ff0000",
+                          "bold": true,
+                          "size": 14,
                           "align": "l"
                         },
-                        "link": "#70AD47",
                         "box": {
-                          "x": 2173.6,
-                          "y": 1010.8,
-                          "w": 326.9,
-                          "h": 59.4
+                          "x": 2168,
+                          "y": 848,
+                          "w": 370.9,
+                          "h": 63.2
+                        },
+                        "hl": true,
+                        "link": "#fa0000",
+                        "wire": {
+                          "a": {
+                            "s": "l",
+                            "t": 0.5
+                          },
+                          "b": {
+                            "s": "l",
+                            "t": 0.5000000000000003
+                          },
+                          "k": [
+                            2144
+                          ]
+                        }
+                      },
+                      {
+                        "id": "n_b2fnvz3t6q",
+                        "type": "line",
+                        "name": "ESG (PEM109)",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#DAE3F3",
+                          "line": "#ff0000",
+                          "lw": 1.33,
+                          "text": "#ff0000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 2168,
+                          "y": 1008,
+                          "w": 370.9,
+                          "h": 63.2
+                        },
+                        "hl": true,
+                        "link": "#ff0000",
+                        "wire": {
+                          "a": {
+                            "s": "l",
+                            "t": 0.5
+                          },
+                          "b": {
+                            "s": "l",
+                            "t": 0.49999999999999856
+                          },
+                          "k": [
+                            2144
+                          ]
+                        }
+                      },
+                      {
+                        "id": "n_vz7bgc3tj0",
+                        "type": "line",
+                        "name": "RAMI 4.0 (PEM110)",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#DAE3F3",
+                          "line": "#ff0000",
+                          "lw": 1.33,
+                          "text": "#ff0000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 2168,
+                          "y": 1088,
+                          "w": 370.9,
+                          "h": 63.2
+                        },
+                        "hl": true,
+                        "link": "#ff0000",
+                        "wire": {
+                          "a": {
+                            "s": "l",
+                            "t": 0.5
+                          },
+                          "b": {
+                            "s": "l",
+                            "t": 0.49999999999999856
+                          },
+                          "k": [
+                            2144
+                          ]
+                        }
+                      },
+                      {
+                        "id": "n_vefh2p4qew",
+                        "type": "line",
+                        "name": "Metal Fabrication and Enclosure Business (PEM108)",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#DAE3F3",
+                          "line": "#ff0505",
+                          "lw": 1.33,
+                          "text": "#fe0101",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 2164,
+                          "y": 928,
+                          "w": 370.9,
+                          "h": 63.2
+                        },
+                        "link": "#ff0505",
+                        "wire": {
+                          "a": {
+                            "s": "l",
+                            "t": 0.5
+                          },
+                          "b": {
+                            "s": "l",
+                            "t": 0.5000000000000003
+                          },
+                          "k": [
+                            2144
+                          ]
                         }
                       }
                     ],
@@ -48146,174 +47835,23 @@
                       "fill": "#FFE699",
                       "line": "#70AD47",
                       "lw": 1.33,
-                      "text": "#0000FF",
+                      "text": "#fc0303",
                       "bold": true,
                       "size": 14,
                       "align": "l"
                     },
-                    "link": "#70AD47",
                     "box": {
-                      "x": 2125.7,
-                      "y": 603.8,
-                      "w": 370.9,
+                      "x": 2120,
+                      "y": 680,
+                      "w": 416,
                       "h": 63.2
-                    }
-                  },
-                  {
-                    "id": "n_pem_76",
-                    "type": "line",
-                    "name": "Metal Fabrication and Enclosure Business (PEM106)",
-                    "nameEn": "",
-                    "code": "PEM106",
-                    "title": "",
-                    "head": "",
-                    "hc": 0,
-                    "staff": false,
-                    "layout": "auto",
-                    "note": "",
-                    "children": [
-                      {
-                        "id": "n_pem_79",
-                        "type": "section",
-                        "name": "Sale & Operation Plan and Proposal Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2169.8,
-                          "y": 1218.3,
-                          "w": 321,
-                          "h": 42.3
-                        }
-                      },
-                      {
-                        "id": "n_pem_80",
-                        "type": "section",
-                        "name": "Warehouse and Material Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2168.2,
-                          "y": 1273.2,
-                          "w": 322.8,
-                          "h": 36.5
-                        }
-                      },
-                      {
-                        "id": "n_pem_77",
-                        "type": "section",
-                        "name": "Production Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2168.6,
-                          "y": 1320.5,
-                          "w": 322.8,
-                          "h": 36.7
-                        }
-                      },
-                      {
-                        "id": "n_pem_78",
-                        "type": "section",
-                        "name": "Engineering & Testing & Quality Assurance Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2168.2,
-                          "y": 1366.4,
-                          "w": 322.8,
-                          "h": 37
-                        }
-                      }
-                    ],
-                    "style": {
-                      "fill": "#FFE699",
-                      "line": "#70AD47",
-                      "lw": 1.33,
-                      "text": "#0000FF",
-                      "bold": true,
-                      "size": 14,
-                      "align": "l"
                     },
-                    "link": "#70AD47",
-                    "box": {
-                      "x": 2126.3,
-                      "y": 1156.4,
-                      "w": 366.2,
-                      "h": 51.7
-                    }
+                    "link": "#70AD47"
                   },
                   {
                     "id": "n_pem_162",
                     "type": "line",
-                    "name": "Instrument Transformer Business (PEM107)",
+                    "name": "Instrument Transformer Business (PEM102)",
                     "nameEn": "",
                     "code": "PEM107",
                     "title": "",
@@ -48322,204 +47860,23 @@
                     "staff": false,
                     "layout": "auto",
                     "note": "",
-                    "children": [
-                      {
-                        "id": "n_pem_165",
-                        "type": "section",
-                        "name": "Sale & Operation Plan and Proposal Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2160,
-                          "y": 1486.7,
-                          "w": 321,
-                          "h": 39.7
-                        }
-                      },
-                      {
-                        "id": "n_pem_166",
-                        "type": "section",
-                        "name": "Warehouse and Material Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2158.4,
-                          "y": 1537.3,
-                          "w": 322.8,
-                          "h": 36.7
-                        }
-                      },
-                      {
-                        "id": "n_pem_163",
-                        "type": "section",
-                        "name": "Production Management Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2158.7,
-                          "y": 1585.2,
-                          "w": 322.8,
-                          "h": 36.7
-                        }
-                      },
-                      {
-                        "id": "n_pem_164",
-                        "type": "section",
-                        "name": "Engineering & Testing & Quality Assurance Section",
-                        "nameEn": "",
-                        "code": "",
-                        "title": "",
-                        "head": "",
-                        "hc": 0,
-                        "staff": false,
-                        "layout": "auto",
-                        "note": "",
-                        "children": [],
-                        "style": {
-                          "fill": "#FFFFFF",
-                          "line": "#70AD47",
-                          "lw": 1.33,
-                          "text": "#000000",
-                          "bold": false,
-                          "size": 12,
-                          "align": "l"
-                        },
-                        "link": "#70AD47",
-                        "box": {
-                          "x": 2158.4,
-                          "y": 1630.6,
-                          "w": 322.8,
-                          "h": 37
-                        }
-                      }
-                    ],
-                    "style": {
-                      "fill": "#FFFFFF",
-                      "line": "#70AD47",
-                      "lw": 1.33,
-                      "text": "#000000",
-                      "bold": true,
-                      "size": 14,
-                      "align": "l"
-                    },
-                    "link": "#70AD47",
-                    "box": {
-                      "x": 2116.5,
-                      "y": 1424.8,
-                      "w": 366.2,
-                      "h": 51.3
-                    }
-                  },
-                  {
-                    "id": "n_3mypxaonbu",
-                    "type": "line",
-                    "name": "สายงานใหม่",
-                    "nameEn": "",
-                    "code": "",
-                    "title": "",
-                    "head": "",
-                    "hc": 0,
-                    "staff": false,
-                    "layout": "auto",
-                    "note": "",
                     "children": [],
                     "style": {
-                      "fill": "#FFFFFF",
-                      "line": "#70AD47",
+                      "fill": "#DAE3F3",
+                      "line": "#fc0303",
                       "lw": 1.33,
-                      "text": "#000000",
+                      "text": "#fe0101",
                       "bold": true,
                       "size": 14,
                       "align": "l"
                     },
-                    "link": "#70AD47",
                     "box": {
-                      "x": 2120,
-                      "y": 1700,
-                      "w": 366.2,
+                      "x": 1652,
+                      "y": 700,
+                      "w": 384,
                       "h": 51.3
-                    }
-                  },
-                  {
-                    "id": "n_j14db8p3v6",
-                    "type": "line",
-                    "name": "สายงานใหม่",
-                    "nameEn": "",
-                    "code": "",
-                    "title": "",
-                    "head": "",
-                    "hc": 0,
-                    "staff": false,
-                    "layout": "auto",
-                    "note": "",
-                    "children": [],
-                    "style": {
-                      "fill": "#FFFFFF",
-                      "line": "#70AD47",
-                      "lw": 1.33,
-                      "text": "#000000",
-                      "bold": true,
-                      "size": 14,
-                      "align": "l"
                     },
-                    "link": "#70AD47",
-                    "box": {
-                      "x": 2120,
-                      "y": 1763.3,
-                      "w": 366.2,
-                      "h": 51.3
-                    }
+                    "link": "#fc0303"
                   },
                   {
                     "id": "n_pem_36",
@@ -49208,6 +48565,98 @@
                           "w": 346.9,
                           "h": 46.6
                         }
+                      },
+                      {
+                        "id": "n_fyxs9pelxm",
+                        "type": "division",
+                        "name": "CRM Tendering",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "บรรหาร",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#DAE3F3",
+                          "line": "#ff0000",
+                          "lw": 1.33,
+                          "text": "#ff0000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 2644,
+                          "y": 952,
+                          "w": 346.9,
+                          "h": 46.6
+                        },
+                        "hl": true,
+                        "link": "#ff0000"
+                      },
+                      {
+                        "id": "n_5xaqcffceq",
+                        "type": "division",
+                        "name": "Omni Channel",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "เก๋, กิ๊ก",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#DAE3F3",
+                          "line": "#ff0000",
+                          "lw": 1.33,
+                          "text": "#ff0000",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 2644,
+                          "y": 1010.6,
+                          "w": 346.9,
+                          "h": 46.6
+                        },
+                        "hl": true,
+                        "link": "#ff0000"
+                      },
+                      {
+                        "id": "n_ztn5b6fjgl",
+                        "type": "division",
+                        "name": "TCS & Recurring",
+                        "nameEn": "",
+                        "code": "",
+                        "title": "????",
+                        "head": "",
+                        "hc": 0,
+                        "staff": false,
+                        "layout": "auto",
+                        "note": "",
+                        "children": [],
+                        "style": {
+                          "fill": "#DAE3F3",
+                          "line": "#fc0303",
+                          "lw": 1.33,
+                          "text": "#fe0101",
+                          "bold": true,
+                          "size": 14,
+                          "align": "l"
+                        },
+                        "box": {
+                          "x": 2644,
+                          "y": 1069.2,
+                          "w": 346.9,
+                          "h": 46.6
+                        },
+                        "link": "#fc0303"
                       }
                     ],
                     "style": {
